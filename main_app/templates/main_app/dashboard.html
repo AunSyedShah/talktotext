@@ -1,0 +1,302 @@
+{% extends 'base.html' %}
+
+{% block title %}Dashboard - TalkToText Pro{% endblock %}
+
+{% block page_title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <!-- Stats Cards -->
+    <div class="col-lg-3 col-md-6 mb-4">
+        <div class="card bg-primary text-white h-100">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h4 class="card-title">{{ total_meetings }}</h4>
+                        <p class="card-text">Total Meetings</p>
+                    </div>
+                    <i class="fas fa-microphone fa-2x opacity-75"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6 mb-4">
+        <div class="card bg-success text-white h-100">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h4 class="card-title">{{ completed_meetings }}</h4>
+                        <p class="card-text">Completed</p>
+                    </div>
+                    <i class="fas fa-check-circle fa-2x opacity-75"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6 mb-4">
+        <div class="card bg-info text-white h-100">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h4 class="card-title">{{ success_rate|floatformat:1 }}%</h4>
+                        <p class="card-text">Success Rate</p>
+                    </div>
+                    <i class="fas fa-chart-line fa-2x opacity-75"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6 mb-4">
+        <div class="card bg-warning text-white h-100">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h4 class="card-title">{{ processing_meetings }}</h4>
+                        <p class="card-text">Processing</p>
+                    </div>
+                    <i class="fas fa-spinner fa-spin fa-2x opacity-75"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <!-- Quick Actions -->
+    <div class="col-lg-4 mb-4">
+        <div class="card h-100">
+            <div class="card-header">
+                <h5 class="card-title mb-0">
+                    <i class="fas fa-rocket me-2"></i>
+                    Quick Actions
+                </h5>
+            </div>
+            <div class="card-body">
+                <div class="d-grid gap-3">
+                    <a href="{% url 'upload' %}" class="btn btn-primary btn-lg">
+                        <i class="fas fa-upload me-2"></i>
+                        Upload New Meeting
+                    </a>
+                    
+                    <a href="{% url 'meeting_history' %}" class="btn btn-outline-secondary">
+                        <i class="fas fa-history me-2"></i>
+                        View All Meetings
+                    </a>
+                    
+                    <button class="btn btn-outline-info" onclick="showQuickHelp()">
+                        <i class="fas fa-question-circle me-2"></i>
+                        How It Works
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Recent Meetings -->
+    <div class="col-lg-8 mb-4">
+        <div class="card h-100">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="card-title mb-0">
+                    <i class="fas fa-clock me-2"></i>
+                    Recent Meetings
+                </h5>
+                <a href="{% url 'meeting_history' %}" class="btn btn-sm btn-outline-primary">
+                    View All
+                </a>
+            </div>
+            <div class="card-body">
+                {% if recent_meetings %}
+                <div class="table-responsive">
+                    <table class="table table-hover">
+                        <thead>
+                            <tr>
+                                <th>Meeting</th>
+                                <th>Language</th>
+                                <th>Status</th>
+                                <th>Created</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for meeting in recent_meetings %}
+                            <tr>
+                                <td>
+                                    <strong>{{ meeting.title|default:meeting.filename|truncatechars:30 }}</strong>
+                                </td>
+                                <td>
+                                    <span class="badge bg-light text-dark">
+                                        {{ meeting.get_original_language_display }}
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="status-badge status-{{ meeting.status }}">
+                                        {{ meeting.get_status_display }}
+                                    </span>
+                                </td>
+                                <td>
+                                    <small class="text-muted">{{ meeting.created_at|timesince }} ago</small>
+                                </td>
+                                <td>
+                                    <a href="{% url 'meeting_detail' meeting.id %}" 
+                                       class="btn btn-sm btn-outline-primary" title="View Details">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                {% else %}
+                <div class="text-center py-4">
+                    <i class="fas fa-inbox fa-2x text-muted mb-3"></i>
+                    <h6>No meetings yet</h6>
+                    <p class="text-muted">Upload your first meeting recording to get started!</p>
+                    <a href="{% url 'upload' %}" class="btn btn-primary">
+                        <i class="fas fa-upload me-2"></i>
+                        Upload Meeting
+                    </a>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Features Overview -->
+<div class="row">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5 class="card-title mb-0">
+                    <i class="fas fa-star me-2"></i>
+                    TalkToText Pro Features
+                </h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-3 mb-3">
+                        <div class="text-center">
+                            <div class="feature-icon bg-primary text-white rounded-circle mx-auto mb-3" 
+                                 style="width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;">
+                                <i class="fas fa-microphone fa-lg"></i>
+                            </div>
+                            <h6>AI Speech-to-Text</h6>
+                            <p class="text-muted small">Advanced AI transcription using OpenAI Whisper technology</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-3 mb-3">
+                        <div class="text-center">
+                            <div class="feature-icon bg-success text-white rounded-circle mx-auto mb-3" 
+                                 style="width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;">
+                                <i class="fas fa-language fa-lg"></i>
+                            </div>
+                            <h6>Multi-Language Support</h6>
+                            <p class="text-muted small">Automatic translation from 12+ languages to English</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-3 mb-3">
+                        <div class="text-center">
+                            <div class="feature-icon bg-info text-white rounded-circle mx-auto mb-3" 
+                                 style="width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;">
+                                <i class="fas fa-brain fa-lg"></i>
+                            </div>
+                            <h6>AI-Generated Notes</h6>
+                            <p class="text-muted small">Structured meeting minutes with summaries and action items</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-3 mb-3">
+                        <div class="text-center">
+                            <div class="feature-icon bg-warning text-white rounded-circle mx-auto mb-3" 
+                                 style="width: 60px; height: 60px; display: flex; align-items: center; justify-content: center;">
+                                <i class="fas fa-download fa-lg"></i>
+                            </div>
+                            <h6>Export & Share</h6>
+                            <p class="text-muted small">Download as PDF or share via email integration</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Quick Help Modal -->
+<div class="modal fade" id="quickHelpModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-question-circle me-2"></i>
+                    How TalkToText Pro Works
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h6><i class="fas fa-upload text-primary me-2"></i>1. Upload Your Audio</h6>
+                        <p class="text-muted">Upload meeting recordings in MP3, WAV, MP4, or other supported formats. Select the original language if known.</p>
+                        
+                        <h6><i class="fas fa-cog text-info me-2"></i>2. AI Processing</h6>
+                        <p class="text-muted">Our AI transcribes speech to text, translates if needed, and optimizes the content for analysis.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h6><i class="fas fa-brain text-success me-2"></i>3. Generate Notes</h6>
+                        <p class="text-muted">ChatGPT analyzes the transcript and creates structured meeting notes with summaries, key points, and action items.</p>
+                        
+                        <h6><i class="fas fa-download text-warning me-2"></i>4. Export & Share</h6>
+                        <p class="text-muted">Download your meeting notes as PDF or share them directly via email integration.</p>
+                    </div>
+                </div>
+                
+                <hr>
+                
+                <h6>Supported File Formats:</h6>
+                <p class="text-muted">MP3, WAV, MP4, M4A, OGG (Max size: 100MB)</p>
+                
+                <h6>Supported Languages:</h6>
+                <p class="text-muted">English, Spanish, French, German, Chinese, Japanese, Korean, Arabic, Hindi, Portuguese, Russian, Italian, Dutch</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <a href="{% url 'upload' %}" class="btn btn-primary">
+                    <i class="fas fa-upload me-2"></i>
+                    Start Upload
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+function showQuickHelp() {
+    const modal = new bootstrap.Modal(document.getElementById('quickHelpModal'));
+    modal.show();
+}
+
+// Auto-refresh processing count
+function updateProcessingCount() {
+    fetch('/api/dashboard/stats/')
+        .then(response => response.json())
+        .then(data => {
+            // Update processing count if API is implemented
+            // This would be part of the functional implementation
+        })
+        .catch(error => {
+            console.log('Dashboard stats not available yet');
+        });
+}
+
+// Refresh stats every 30 seconds
+setInterval(updateProcessingCount, 30000);
+</script>
+{% endblock %}

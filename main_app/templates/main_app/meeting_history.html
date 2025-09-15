@@ -1,0 +1,389 @@
+{% extends 'base.html' %}
+
+{% block title %}Meeting History - TalkToText Pro{% endblock %}
+
+{% block page_title %}Meeting History{% endblock %}
+
+{% block breadcrumb %}
+<nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="{% url 'home' %}">Dashboard</a></li>
+        <li class="breadcrumb-item active">Meeting History</li>
+    </ol>
+</nav>
+{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <!-- Search and Filters Card -->
+        <div class="card mb-4">
+            <div class="card-body">
+                <form method="get" class="row g-3">
+                    <div class="col-md-4">
+                        <label for="search" class="form-label">
+                            <i class="fas fa-search me-2"></i>Search Meetings
+                        </label>
+                        <input type="text" class="form-control" id="search" name="search" 
+                               value="{{ search_query }}" 
+                               placeholder="Search by title or filename...">
+                    </div>
+                    
+                    <div class="col-md-3">
+                        <label for="status" class="form-label">
+                            <i class="fas fa-filter me-2"></i>Status
+                        </label>
+                        <select class="form-select" id="status" name="status">
+                            <option value="">All Statuses</option>
+                            {% for value, label in status_choices %}
+                            <option value="{{ value }}" {% if status_filter == value %}selected{% endif %}>
+                                {{ label }}
+                            </option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    
+                    <div class="col-md-3">
+                        <label for="language" class="form-label">
+                            <i class="fas fa-language me-2"></i>Language
+                        </label>
+                        <select class="form-select" id="language" name="language">
+                            <option value="">All Languages</option>
+                            {% for value, label in language_choices %}
+                            <option value="{{ value }}" {% if language_filter == value %}selected{% endif %}>
+                                {{ label }}
+                            </option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    
+                    <div class="col-md-2 d-flex align-items-end gap-2">
+                        <button type="submit" class="btn btn-primary flex-fill">
+                            <i class="fas fa-search"></i>
+                        </button>
+                        <a href="{% url 'meeting_history' %}" class="btn btn-outline-secondary">
+                            <i class="fas fa-times"></i>
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Results Summary -->
+        <div class="row mb-4">
+            <div class="col-md-8">
+                <h5 class="mb-0">
+                    {% if search_query or status_filter or language_filter %}
+                        Search Results 
+                        <small class="text-muted">
+                            ({{ page_obj.paginator.count }} meeting{{ page_obj.paginator.count|pluralize }} found)
+                        </small>
+                    {% else %}
+                        All Meetings 
+                        <small class="text-muted">
+                            ({{ page_obj.paginator.count }} total)
+                        </small>
+                    {% endif %}
+                </h5>
+            </div>
+            <div class="col-md-4 text-end">
+                <a href="{% url 'upload' %}" class="btn btn-primary">
+                    <i class="fas fa-plus me-2"></i>
+                    New Meeting
+                </a>
+            </div>
+        </div>
+        
+        <!-- Meetings List -->
+        {% if page_obj %}
+            <div class="row">
+                {% for meeting in page_obj %}
+                <div class="col-lg-6 mb-4">
+                    <div class="card meeting-card h-100">
+                        <div class="card-header d-flex justify-content-between align-items-center">
+                            <h6 class="card-title mb-0">
+                                <i class="fas fa-microphone me-2"></i>
+                                {{ meeting.title|default:meeting.filename|truncatechars:40 }}
+                            </h6>
+                            <span class="status-badge status-{{ meeting.status }}">
+                                {{ meeting.get_status_display }}
+                            </span>
+                        </div>
+                        
+                        <div class="card-body">
+                            <div class="row mb-3">
+                                <div class="col-6">
+                                    <small class="text-muted">Language:</small><br>
+                                    <strong>{{ meeting.get_original_language_display }}</strong>
+                                </div>
+                                <div class="col-6">
+                                    <small class="text-muted">Uploaded:</small><br>
+                                    <strong>{{ meeting.created_at|date:"M d, Y" }}</strong>
+                                </div>
+                            </div>
+                            
+                            {% if meeting.processing_completed_at %}
+                            <div class="row mb-3">
+                                <div class="col-6">
+                                    <small class="text-muted">Processing Time:</small><br>
+                                    <strong>{{ meeting.duration_formatted }}</strong>
+                                </div>
+                                <div class="col-6">
+                                    <small class="text-muted">Completed:</small><br>
+                                    <strong>{{ meeting.processing_completed_at|date:"M d, H:i" }}</strong>
+                                </div>
+                            </div>
+                            {% endif %}
+                            
+                            {% if not meeting.is_completed and not meeting.has_error %}
+                            <div class="mb-3">
+                                <small class="text-muted">Progress:</small>
+                                <div class="progress mt-1">
+                                    <div class="progress-bar" 
+                                         style="width: {{ meeting.progress_percentage }}%"
+                                         role="progressbar" 
+                                         aria-valuenow="{{ meeting.progress_percentage }}" 
+                                         aria-valuemin="0" 
+                                         aria-valuemax="100">
+                                    </div>
+                                </div>
+                                <small class="text-muted">{{ meeting.progress_percentage }}% complete</small>
+                            </div>
+                            {% endif %}
+                            
+                            {% if meeting.has_error %}
+                            <div class="alert alert-danger py-2 mb-3">
+                                <small>
+                                    <i class="fas fa-exclamation-triangle me-1"></i>
+                                    Processing failed
+                                </small>
+                            </div>
+                            {% endif %}
+                        </div>
+                        
+                        <div class="card-footer bg-transparent">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <small class="text-muted">
+                                    <i class="fas fa-clock me-1"></i>
+                                    {{ meeting.created_at|timesince }} ago
+                                </small>
+                                
+                                <div class="btn-group" role="group">
+                                    <a href="{% url 'meeting_detail' meeting.id %}" 
+                                       class="btn btn-sm btn-outline-primary" 
+                                       title="View Details">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    
+                                    {% if meeting.is_completed %}
+                                    <button class="btn btn-sm btn-outline-success" 
+                                            title="Download Notes"
+                                            onclick="downloadMeetingNotes('{{ meeting.id }}')">
+                                        <i class="fas fa-download"></i>
+                                    </button>
+                                    {% endif %}
+                                    
+                                    <button class="btn btn-sm btn-outline-danger" 
+                                            title="Delete Meeting"
+                                            onclick="confirmDelete('{{ meeting.id }}', '{{ meeting.title|default:meeting.filename|escapejs }}')">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            
+            <!-- Pagination -->
+            {% if page_obj.has_other_pages %}
+            <nav aria-label="Meeting pagination">
+                <ul class="pagination justify-content-center">
+                    {% if page_obj.has_previous %}
+                        <li class="page-item">
+                            <a class="page-link" href="?page=1{% if search_query %}&search={{ search_query }}{% endif %}{% if status_filter %}&status={{ status_filter }}{% endif %}{% if language_filter %}&language={{ language_filter }}{% endif %}">
+                                <i class="fas fa-angle-double-left"></i>
+                            </a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link" href="?page={{ page_obj.previous_page_number }}{% if search_query %}&search={{ search_query }}{% endif %}{% if status_filter %}&status={{ status_filter }}{% endif %}{% if language_filter %}&language={{ language_filter }}{% endif %}">
+                                <i class="fas fa-angle-left"></i>
+                            </a>
+                        </li>
+                    {% endif %}
+                    
+                    {% for num in page_obj.paginator.page_range %}
+                        {% if page_obj.number == num %}
+                            <li class="page-item active">
+                                <span class="page-link">{{ num }}</span>
+                            </li>
+                        {% elif num > page_obj.number|add:'-3' and num < page_obj.number|add:'3' %}
+                            <li class="page-item">
+                                <a class="page-link" href="?page={{ num }}{% if search_query %}&search={{ search_query }}{% endif %}{% if status_filter %}&status={{ status_filter }}{% endif %}{% if language_filter %}&language={{ language_filter }}{% endif %}">
+                                    {{ num }}
+                                </a>
+                            </li>
+                        {% endif %}
+                    {% endfor %}
+                    
+                    {% if page_obj.has_next %}
+                        <li class="page-item">
+                            <a class="page-link" href="?page={{ page_obj.next_page_number }}{% if search_query %}&search={{ search_query }}{% endif %}{% if status_filter %}&status={{ status_filter }}{% endif %}{% if language_filter %}&language={{ language_filter }}{% endif %}">
+                                <i class="fas fa-angle-right"></i>
+                            </a>
+                        </li>
+                        <li class="page-item">
+                            <a class="page-link" href="?page={{ page_obj.paginator.num_pages }}{% if search_query %}&search={{ search_query }}{% endif %}{% if status_filter %}&status={{ status_filter }}{% endif %}{% if language_filter %}&language={{ language_filter }}{% endif %}">
+                                <i class="fas fa-angle-double-right"></i>
+                            </a>
+                        </li>
+                    {% endif %}
+                </ul>
+            </nav>
+            {% endif %}
+            
+        {% else %}
+            <!-- Empty State -->
+            <div class="card">
+                <div class="card-body text-center py-5">
+                    {% if search_query or status_filter or language_filter %}
+                        <i class="fas fa-search fa-3x text-muted mb-3"></i>
+                        <h4>No meetings found</h4>
+                        <p class="text-muted">
+                            No meetings match your search criteria. Try adjusting your filters or search terms.
+                        </p>
+                        <a href="{% url 'meeting_history' %}" class="btn btn-outline-secondary">
+                            <i class="fas fa-times me-2"></i>
+                            Clear Filters
+                        </a>
+                    {% else %}
+                        <i class="fas fa-microphone fa-3x text-muted mb-3"></i>
+                        <h4>No meetings yet</h4>
+                        <p class="text-muted">
+                            You haven't uploaded any meeting recordings yet. Get started by uploading your first meeting!
+                        </p>
+                        <a href="{% url 'upload' %}" class="btn btn-primary">
+                            <i class="fas fa-upload me-2"></i>
+                            Upload First Meeting
+                        </a>
+                    {% endif %}
+                </div>
+            </div>
+        {% endif %}
+    </div>
+</div>
+
+<!-- Delete Confirmation Modal -->
+<div class="modal fade" id="deleteModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-exclamation-triangle text-danger me-2"></i>
+                    Confirm Deletion
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>Are you sure you want to delete the meeting:</p>
+                <p><strong id="meetingToDelete"></strong></p>
+                <p class="text-danger">
+                    <i class="fas fa-warning me-2"></i>
+                    This action cannot be undone. All associated data including transcripts and notes will be permanently removed.
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    <i class="fas fa-times me-2"></i>
+                    Cancel
+                </button>
+                <a href="#" id="confirmDeleteBtn" class="btn btn-danger">
+                    <i class="fas fa-trash me-2"></i>
+                    Delete Meeting
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+function confirmDelete(meetingId, meetingTitle) {
+    document.getElementById('meetingToDelete').textContent = meetingTitle;
+    document.getElementById('confirmDeleteBtn').href = `/meeting/${meetingId}/delete/`;
+    
+    const modal = new bootstrap.Modal(document.getElementById('deleteModal'));
+    modal.show();
+}
+
+function downloadMeetingNotes(meetingId) {
+    // TODO: Implement download functionality
+    alert('Download functionality will be implemented in the next phase.');
+}
+
+// Auto-refresh for meetings that are still processing
+function checkProcessingMeetings() {
+    const processingCards = document.querySelectorAll('[data-meeting-id]');
+    
+    processingCards.forEach(card => {
+        const meetingId = card.dataset.meetingId;
+        const statusBadge = card.querySelector('.status-badge');
+        
+        if (statusBadge && !statusBadge.classList.contains('status-completed') && 
+            !statusBadge.classList.contains('status-failed')) {
+            
+            fetch(`/api/meeting/${meetingId}/status/`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.is_completed || data.has_error) {
+                        // Refresh the page to show updated status
+                        location.reload();
+                    }
+                })
+                .catch(error => {
+                    console.error('Status check error:', error);
+                });
+        }
+    });
+}
+
+// Check processing status every 10 seconds
+setInterval(checkProcessingMeetings, 10000);
+
+// Keyboard shortcuts
+document.addEventListener('keydown', function(e) {
+    // Ctrl/Cmd + K to focus search
+    if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+        e.preventDefault();
+        document.getElementById('search').focus();
+    }
+    
+    // Enter key in search field
+    if (e.target.id === 'search' && e.key === 'Enter') {
+        e.target.closest('form').submit();
+    }
+});
+
+// Auto-submit form on filter change
+document.addEventListener('DOMContentLoaded', function() {
+    const statusSelect = document.getElementById('status');
+    const languageSelect = document.getElementById('language');
+    
+    [statusSelect, languageSelect].forEach(select => {
+        select.addEventListener('change', function() {
+            this.closest('form').submit();
+        });
+    });
+});
+
+// Add tooltips
+document.addEventListener('DOMContentLoaded', function() {
+    const tooltipTriggerList = [].slice.call(document.querySelectorAll('[title]'));
+    tooltipTriggerList.map(function(tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl);
+    });
+});
+</script>
+{% endblock %}

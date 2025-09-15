@@ -1,0 +1,987 @@
+INFO 2025-09-13 18:36:57,765 autoreload 5360 16228 Watching for file changes with StatReloader
+INFO 2025-09-13 18:37:37,543 autoreload 3012 15616 Watching for file changes with StatReloader
+WARNING 2025-09-13 18:37:42,497 log 3012 19004 Not Found: /api/dashboard/stats/
+WARNING 2025-09-13 18:37:42,500 basehttp 3012 19004 "GET /api/dashboard/stats/ HTTP/1.1" 404 4892
+INFO 2025-09-13 18:37:43,488 basehttp 3012 19004 "GET / HTTP/1.1" 200 18981
+INFO 2025-09-13 18:37:48,581 basehttp 3012 19004 "GET /test-gemini/ HTTP/1.1" 200 18591
+WARNING 2025-09-13 18:38:09,837 log 3012 19004 Bad Request: /api/test-gemini/
+WARNING 2025-09-13 18:38:09,838 basehttp 3012 19004 "POST /api/test-gemini/ HTTP/1.1" 400 51
+WARNING 2025-09-13 18:56:25,780 log 3012 18956 Bad Request: /api/test-gemini/
+WARNING 2025-09-13 18:56:25,785 basehttp 3012 18956 "POST /api/test-gemini/ HTTP/1.1" 400 51
+INFO 2025-09-13 18:56:29,680 basehttp 3012 18956 "GET /test-gemini/ HTTP/1.1" 200 18591
+INFO 2025-09-13 18:59:30,988 autoreload 3012 15616 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\views.py changed, reloading.
+INFO 2025-09-13 18:59:32,818 autoreload 8236 9668 Watching for file changes with StatReloader
+INFO 2025-09-13 18:59:44,286 autoreload 8236 9668 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\urls.py changed, reloading.
+INFO 2025-09-13 18:59:45,650 autoreload 7204 1716 Watching for file changes with StatReloader
+INFO 2025-09-13 19:00:09,251 autoreload 7204 1716 D:\aunsyedshah\techwiz\techwiz_6\tts\tts\settings.py changed, reloading.
+INFO 2025-09-13 19:00:10,988 autoreload 492 16648 Watching for file changes with StatReloader
+INFO 2025-09-13 19:04:34,416 autoreload 15616 3012 Watching for file changes with StatReloader
+INFO 2025-09-13 19:04:44,179 basehttp 15616 19392 "GET /test-gemini/ HTTP/1.1" 200 20205
+ERROR 2025-09-13 19:04:46,013 services 15616 19392 Failed to initialize Gemini client: module 'google.genai' has no attribute 'configure'
+INFO 2025-09-13 19:04:46,028 basehttp 15616 19392 "GET /api/check-api-key/ HTTP/1.1" 200 166
+INFO 2025-09-13 19:04:54,115 basehttp 15616 19392 "GET /test-gemini/ HTTP/1.1" 200 20205
+ERROR 2025-09-13 19:04:54,790 services 15616 19392 Failed to initialize Gemini client: module 'google.genai' has no attribute 'configure'
+INFO 2025-09-13 19:04:54,791 basehttp 15616 19392 "GET /api/check-api-key/ HTTP/1.1" 200 166
+INFO 2025-09-13 19:05:50,489 autoreload 15616 3012 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:05:52,439 autoreload 3792 8484 Watching for file changes with StatReloader
+INFO 2025-09-13 19:06:04,469 autoreload 3792 8484 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:06:05,850 autoreload 10720 16120 Watching for file changes with StatReloader
+INFO 2025-09-13 19:06:10,773 autoreload 10720 16120 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:06:12,321 autoreload 12660 17540 Watching for file changes with StatReloader
+INFO 2025-09-13 19:06:17,574 autoreload 12660 17540 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:06:18,935 autoreload 16104 2804 Watching for file changes with StatReloader
+INFO 2025-09-13 19:06:22,589 autoreload 16104 2804 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:06:25,098 autoreload 1768 10380 Watching for file changes with StatReloader
+INFO 2025-09-13 19:06:28,547 autoreload 1768 10380 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:06:30,322 autoreload 16856 14212 Watching for file changes with StatReloader
+INFO 2025-09-13 19:06:34,570 autoreload 16856 14212 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:06:36,086 autoreload 16788 6424 Watching for file changes with StatReloader
+INFO 2025-09-13 19:06:40,293 autoreload 16788 6424 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:06:41,840 autoreload 4052 14272 Watching for file changes with StatReloader
+INFO 2025-09-13 19:06:47,111 autoreload 4052 14272 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:06:48,511 autoreload 5400 1876 Watching for file changes with StatReloader
+INFO 2025-09-13 19:06:56,027 autoreload 5400 1876 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:06:57,451 autoreload 19116 15940 Watching for file changes with StatReloader
+INFO 2025-09-13 19:07:55,217 autoreload 19116 15940 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:08:02,580 autoreload 18072 1768 Watching for file changes with StatReloader
+INFO 2025-09-13 19:08:22,427 autoreload 18072 1768 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:08:24,814 autoreload 18156 8624 Watching for file changes with StatReloader
+INFO 2025-09-13 19:09:42,863 autoreload 15912 15672 Watching for file changes with StatReloader
+INFO 2025-09-13 19:09:48,497 basehttp 15912 4052 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 19:09:51,176 services 15912 1432 Gemini client initialized successfully
+INFO 2025-09-13 19:09:51,180 basehttp 15912 1432 "GET /api/check-api-key/ HTTP/1.1" 200 133
+WARNING 2025-09-13 19:09:56,063 log 15912 1432 Bad Request: /api/test-gemini/
+WARNING 2025-09-13 19:09:56,065 basehttp 15912 1432 "POST /api/test-gemini/ HTTP/1.1" 400 51
+INFO 2025-09-13 19:09:58,835 basehttp 15912 17672 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 19:10:01,555 services 15912 17672 Gemini client initialized successfully
+INFO 2025-09-13 19:10:01,565 basehttp 15912 17672 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 19:10:08,139 services 15912 17672 Gemini client initialized successfully
+INFO 2025-09-13 19:10:08,149 basehttp 15912 17672 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 19:10:18,763 basehttp 15912 17396 "GET /upload/ HTTP/1.1" 200 19373
+INFO 2025-09-13 19:11:49,861 basehttp 15912 2672 "POST /upload/ HTTP/1.1" 302 0
+ERROR 2025-09-13 19:11:50,259 log 15912 2672 Internal Server Error: /meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/
+Traceback (most recent call last):
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\smartif.py", line 180, in translate_token
+    op = OPERATORS[token]
+         ~~~~~~~~~^^^^^^^
+KeyError: 'forloop.counter0|multiply:20'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\views.py", line 99, in meeting_detail_view
+    return render(request, 'main_app/meeting_detail.html', context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\backends\django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 518, in parse
+    raise self.error(token, e)
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\loader_tags.py", line 299, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 518, in parse
+    raise self.error(token, e)
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\loader_tags.py", line 234, in do_block
+    nodelist = parser.parse(("endblock",))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 518, in parse
+    raise self.error(token, e)
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\defaulttags.py", line 862, in do_for
+    nodelist_loop = parser.parse(
+                    ^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 518, in parse
+    raise self.error(token, e)
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\defaulttags.py", line 969, in do_if
+    condition = TemplateIfParser(parser, bits).parse()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\defaulttags.py", line 894, in __init__
+    super().__init__(*args, **kwargs)
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\smartif.py", line 171, in __init__
+    mapped_tokens.append(self.translate_token(token))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\smartif.py", line 182, in translate_token
+    return self.create_var(token)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\defaulttags.py", line 897, in create_var
+    return TemplateLiteral(self.template_parser.compile_filter(value), value)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 609, in compile_filter
+    return FilterExpression(token, self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 705, in __init__
+    filter_func = parser.find_filter(filter_name)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\.venv\Lib\site-packages\django\template\base.py", line 615, in find_filter
+    raise TemplateSyntaxError("Invalid filter: '%s'" % filter_name)
+django.template.exceptions.TemplateSyntaxError: Invalid filter: 'multiply'
+ERROR 2025-09-13 19:11:50,274 basehttp 15912 2672 "GET /meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/ HTTP/1.1" 500 360027
+INFO 2025-09-13 19:13:11,141 autoreload 16188 4776 Watching for file changes with StatReloader
+INFO 2025-09-13 19:13:20,402 basehttp 16188 12328 "GET /meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/ HTTP/1.1" 200 20613
+INFO 2025-09-13 19:13:21,450 basehttp 16188 12328 "GET /api/meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:13:26,433 basehttp 16188 12328 "GET /api/meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:13:31,431 basehttp 16188 12328 "GET /api/meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:13:35,576 basehttp 16188 12328 "POST /api/meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/start/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:13:35,592 basehttp 16188 12328 "GET /api/meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:13:36,435 basehttp 16188 12328 "GET /api/meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:13:37,696 services 16188 17280 Gemini client initialized successfully
+INFO 2025-09-13 19:13:38,593 basehttp 16188 12328 "GET /api/meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:13:40,095 _client 16188 17280 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:13:41,434 basehttp 16188 12328 "GET /api/meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:13:41,587 basehttp 16188 12328 "GET /api/meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:13:42,089 _client 16188 17280 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH8_9QyGSb-DyvhFONNpnpNeW40QYnPya0ObegqxeNZZ10GPa1uil349XaI0Y2oHIpZ56OPRLhZPb6dvtlWMLKSP8L5geaAut7AlpDwk_cvw&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:13:42,123 models 16188 17280 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 19:13:44,590 basehttp 16188 12328 "GET /api/meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:13:44,790 _client 16188 17280 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:13:44,804 models 16188 17280 AFC remote call 1 is done.
+INFO 2025-09-13 19:13:45,846 _client 16188 17280 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=This+is+to+test+the+Gemini+API+audio+compatibility+test. "HTTP/2 200 OK"
+INFO 2025-09-13 19:13:45,951 views 16188 17280 Meeting 49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c processed successfully
+INFO 2025-09-13 19:13:46,438 basehttp 16188 12328 "GET /api/meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 19:13:46,508 basehttp 16188 12328 "GET /meeting/49ca6a13-4175-4ec6-a7c1-0f8ead4d7f8c/ HTTP/1.1" 200 31371
+INFO 2025-09-13 19:14:25,523 basehttp 16188 11776 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 19:14:27,884 services 16188 11776 Gemini client initialized successfully
+INFO 2025-09-13 19:14:27,890 basehttp 16188 11776 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 19:15:07,438 basehttp 16188 11776 "GET /upload/ HTTP/1.1" 200 20535
+INFO 2025-09-13 19:15:28,109 basehttp 16188 11776 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 19:15:28,137 basehttp 16188 11776 "GET /meeting/978766c0-1f2d-48bc-9923-4d0e39818979/ HTTP/1.1" 200 20634
+INFO 2025-09-13 19:15:28,839 basehttp 16188 11776 "GET /api/meeting/978766c0-1f2d-48bc-9923-4d0e39818979/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:15:33,509 basehttp 16188 11776 "POST /api/meeting/978766c0-1f2d-48bc-9923-4d0e39818979/start/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:15:33,524 basehttp 16188 11776 "GET /api/meeting/978766c0-1f2d-48bc-9923-4d0e39818979/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:15:33,836 basehttp 16188 11776 "GET /api/meeting/978766c0-1f2d-48bc-9923-4d0e39818979/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:15:35,249 services 16188 6664 Gemini client initialized successfully
+INFO 2025-09-13 19:15:36,539 basehttp 16188 11776 "GET /api/meeting/978766c0-1f2d-48bc-9923-4d0e39818979/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:15:37,016 _client 16188 6664 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:15:38,835 basehttp 16188 11776 "GET /api/meeting/978766c0-1f2d-48bc-9923-4d0e39818979/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:15:39,536 basehttp 16188 11776 "GET /api/meeting/978766c0-1f2d-48bc-9923-4d0e39818979/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:15:39,654 _client 16188 6664 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH8_lq6I1q1lEB-lBozR8N7gw3iWuFYNRvrHm8WRPQYXJvrMb-Wtvhx7MxFPQ8RdYhuUFr_98oLNqe23bfmz2E1G-euYBSOW5omzG3jEWGDA&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:15:39,694 models 16188 6664 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 19:15:42,529 basehttp 16188 11776 "GET /api/meeting/978766c0-1f2d-48bc-9923-4d0e39818979/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:15:42,637 _client 16188 6664 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:15:42,639 models 16188 6664 AFC remote call 1 is done.
+INFO 2025-09-13 19:15:43,561 _client 16188 6664 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=We+have+to+develop+a+face+recognition+attendance+system+which+is+based+on+latest+AI+pre-trained+model.+It+should+be+able+to+enroll+up+to+50%2C000+students+and+it+should+be+scalable. "HTTP/2 200 OK"
+INFO 2025-09-13 19:15:43,664 views 16188 6664 Meeting 978766c0-1f2d-48bc-9923-4d0e39818979 processed successfully
+INFO 2025-09-13 19:15:43,834 basehttp 16188 11776 "GET /api/meeting/978766c0-1f2d-48bc-9923-4d0e39818979/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 19:15:43,895 basehttp 16188 11776 "GET /meeting/978766c0-1f2d-48bc-9923-4d0e39818979/ HTTP/1.1" 200 31767
+INFO 2025-09-13 19:23:30,184 basehttp 16188 7064 "GET /history/ HTTP/1.1" 200 26764
+INFO 2025-09-13 19:23:47,183 basehttp 16188 7064 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 19:23:49,394 services 16188 7064 Gemini client initialized successfully
+INFO 2025-09-13 19:23:49,397 basehttp 16188 7064 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 19:23:52,296 basehttp 16188 7064 "GET /upload/ HTTP/1.1" 200 21570
+INFO 2025-09-13 19:24:09,872 basehttp 16188 7064 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 19:24:09,905 basehttp 16188 7064 "GET /meeting/b6163ed9-eccd-40e6-b5a8-6778abff4370/ HTTP/1.1" 200 20613
+INFO 2025-09-13 19:24:10,668 basehttp 16188 7064 "GET /api/meeting/b6163ed9-eccd-40e6-b5a8-6778abff4370/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:24:15,432 basehttp 16188 7064 "POST /api/meeting/b6163ed9-eccd-40e6-b5a8-6778abff4370/start/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:24:15,446 basehttp 16188 7064 "GET /api/meeting/b6163ed9-eccd-40e6-b5a8-6778abff4370/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:24:15,654 basehttp 16188 7064 "GET /api/meeting/b6163ed9-eccd-40e6-b5a8-6778abff4370/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:24:16,920 services 16188 6428 Gemini client initialized successfully
+INFO 2025-09-13 19:24:18,450 basehttp 16188 7064 "GET /api/meeting/b6163ed9-eccd-40e6-b5a8-6778abff4370/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:24:18,795 _client 16188 6428 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:24:20,649 basehttp 16188 7064 "GET /api/meeting/b6163ed9-eccd-40e6-b5a8-6778abff4370/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:24:20,780 _client 16188 6428 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH89t2Wyc9h_s_NLlsZ1SruSrTkv4M6ovQ3c9uOPaUiFQRJyXMn2787fO5H84wkQp7nWZ5EJISesD3cdqCy-rIOlwZaAcriBoEmx0dB0JKQ&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:24:20,801 models 16188 6428 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 19:24:21,451 basehttp 16188 7064 "GET /api/meeting/b6163ed9-eccd-40e6-b5a8-6778abff4370/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:24:22,138 _client 16188 6428 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:24:22,144 models 16188 6428 AFC remote call 1 is done.
+INFO 2025-09-13 19:24:24,480 basehttp 16188 7064 "GET /api/meeting/b6163ed9-eccd-40e6-b5a8-6778abff4370/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:24:24,544 _client 16188 6428 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+WARNING 2025-09-13 19:24:24,580 services 16188 6428 Chunk translation failed: 'NoneType' object has no attribute 'send', using original text
+INFO 2025-09-13 19:24:24,675 views 16188 6428 Meeting b6163ed9-eccd-40e6-b5a8-6778abff4370 processed successfully
+INFO 2025-09-13 19:24:25,652 basehttp 16188 7064 "GET /api/meeting/b6163ed9-eccd-40e6-b5a8-6778abff4370/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 19:24:25,728 basehttp 16188 7064 "GET /meeting/b6163ed9-eccd-40e6-b5a8-6778abff4370/ HTTP/1.1" 200 32393
+INFO 2025-09-13 19:31:02,377 autoreload 16188 4776 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:31:04,562 autoreload 8292 14848 Watching for file changes with StatReloader
+INFO 2025-09-13 19:31:10,016 autoreload 8292 14848 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:31:11,484 autoreload 6344 18896 Watching for file changes with StatReloader
+INFO 2025-09-13 19:31:16,822 autoreload 6344 18896 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:31:18,216 autoreload 7736 16256 Watching for file changes with StatReloader
+INFO 2025-09-13 19:31:41,869 autoreload 7736 16256 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:31:43,343 autoreload 2908 15036 Watching for file changes with StatReloader
+INFO 2025-09-13 19:31:54,715 autoreload 2908 15036 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:31:56,335 autoreload 8496 7880 Watching for file changes with StatReloader
+INFO 2025-09-13 19:33:24,286 autoreload 16884 8616 Watching for file changes with StatReloader
+INFO 2025-09-13 19:33:31,942 basehttp 16884 3852 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 19:33:37,524 services 16884 3852 Gemini client initialized successfully
+INFO 2025-09-13 19:33:37,532 basehttp 16884 3852 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 19:33:44,094 basehttp 16884 11528 "GET /upload/ HTTP/1.1" 200 22598
+INFO 2025-09-13 19:33:58,881 basehttp 16884 15144 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 19:33:58,941 basehttp 16884 15144 "GET /meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/ HTTP/1.1" 200 20616
+INFO 2025-09-13 19:33:59,935 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:34:04,929 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:34:07,369 basehttp 16884 15144 "POST /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/start/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:34:07,384 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:34:09,188 services 16884 17652 Gemini client initialized successfully
+INFO 2025-09-13 19:34:09,932 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:34:10,381 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:34:10,659 services 16884 17652 Gemini translation client initialized successfully
+INFO 2025-09-13 19:34:11,950 _client 16884 17652 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:34:13,381 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:34:14,074 _client 16884 17652 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH8_jdp5v4SwmSx01Meifry1eq5BbHIybbSWfW36-vzOraDhQCPcznlqy8NZTSWufLcVp3KuE1wx0BiH544jIwigMhmamlEny2DzqUb10ugU&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:34:14,113 models 16884 17652 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 19:34:14,932 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:34:16,075 _client 16884 17652 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:34:16,077 models 16884 17652 AFC remote call 1 is done.
+INFO 2025-09-13 19:34:16,116 models 16884 17652 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 19:34:16,381 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:34:19,380 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:34:19,927 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:34:23,012 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:34:24,978 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:34:25,378 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:34:29,068 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:34:29,936 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:34:31,394 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:34:32,154 _client 16884 17652 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:34:32,157 models 16884 17652 AFC remote call 1 is done.
+INFO 2025-09-13 19:34:32,183 models 16884 17652 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 19:34:35,070 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:34:35,075 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:34:35,376 _client 16884 17652 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:34:35,379 models 16884 17652 AFC remote call 1 is done.
+INFO 2025-09-13 19:34:35,458 views 16884 17652 Meeting b8a7c3e6-3cc1-4611-a63a-bba8f2959c21 processed successfully
+INFO 2025-09-13 19:34:38,042 basehttp 16884 15144 "GET /api/meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 19:34:38,190 basehttp 16884 15144 "GET /meeting/b8a7c3e6-3cc1-4611-a63a-bba8f2959c21/ HTTP/1.1" 200 32131
+INFO 2025-09-13 19:36:36,241 autoreload 16884 8616 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:36:38,455 autoreload 9280 13444 Watching for file changes with StatReloader
+INFO 2025-09-13 19:41:28,389 autoreload 9280 13444 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:41:30,076 autoreload 2260 3408 Watching for file changes with StatReloader
+INFO 2025-09-13 19:41:42,416 autoreload 2260 3408 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:41:43,904 autoreload 15996 17296 Watching for file changes with StatReloader
+INFO 2025-09-13 19:46:24,154 autoreload 1260 10520 Watching for file changes with StatReloader
+INFO 2025-09-13 19:46:28,327 basehttp 1260 17620 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 19:46:32,265 services 1260 17620 Gemini client initialized successfully
+INFO 2025-09-13 19:46:33,280 basehttp 1260 17620 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 19:46:34,487 basehttp 1260 17620 "GET /upload/ HTTP/1.1" 200 23628
+INFO 2025-09-13 19:46:50,137 basehttp 1260 17620 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 19:46:50,189 basehttp 1260 17620 "GET /meeting/5df7d086-54a4-44d2-a4b5-53e08a8eec37/ HTTP/1.1" 200 20619
+INFO 2025-09-13 19:46:50,892 basehttp 1260 17620 "GET /api/meeting/5df7d086-54a4-44d2-a4b5-53e08a8eec37/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:46:53,289 basehttp 1260 17620 "POST /api/meeting/5df7d086-54a4-44d2-a4b5-53e08a8eec37/start/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:46:53,304 basehttp 1260 17620 "GET /api/meeting/5df7d086-54a4-44d2-a4b5-53e08a8eec37/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:46:55,044 services 1260 12896 Gemini client initialized successfully
+INFO 2025-09-13 19:46:55,885 basehttp 1260 17620 "GET /api/meeting/5df7d086-54a4-44d2-a4b5-53e08a8eec37/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:46:56,302 basehttp 1260 17620 "GET /api/meeting/5df7d086-54a4-44d2-a4b5-53e08a8eec37/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:46:57,270 services 1260 12896 Gemini translation client initialized successfully
+INFO 2025-09-13 19:46:59,038 _client 1260 12896 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:46:59,300 basehttp 1260 17620 "GET /api/meeting/5df7d086-54a4-44d2-a4b5-53e08a8eec37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:47:01,072 basehttp 1260 17620 "GET /api/meeting/5df7d086-54a4-44d2-a4b5-53e08a8eec37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:47:01,501 _client 1260 12896 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH8-_7jUGk9Czg7m-YgOw_0ghlwG7ftFZFYdKdA049IsKM9oUpxFCja2jo_MrBdcxpEkW2MxR75FEj1Y-X8AAbYSwlK9Jy2kkpBnylzQwOkg&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:47:01,529 models 1260 12896 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 19:47:03,065 basehttp 1260 17620 "GET /api/meeting/5df7d086-54a4-44d2-a4b5-53e08a8eec37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:47:03,304 _client 1260 12896 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:47:03,307 models 1260 12896 AFC remote call 1 is done.
+WARNING 2025-09-13 19:47:03,347 services 1260 12896 Language detection failed: 'TranslationService' object has no attribute 'translator', defaulting to English
+INFO 2025-09-13 19:47:03,438 views 1260 12896 Meeting 5df7d086-54a4-44d2-a4b5-53e08a8eec37 processed successfully
+INFO 2025-09-13 19:47:05,303 basehttp 1260 17620 "GET /api/meeting/5df7d086-54a4-44d2-a4b5-53e08a8eec37/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 19:47:05,384 basehttp 1260 17620 "GET /meeting/5df7d086-54a4-44d2-a4b5-53e08a8eec37/ HTTP/1.1" 200 31874
+INFO 2025-09-13 19:48:17,832 autoreload 1260 10520 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:48:19,843 autoreload 10008 16604 Watching for file changes with StatReloader
+INFO 2025-09-13 19:49:21,063 autoreload 6836 12724 Watching for file changes with StatReloader
+INFO 2025-09-13 19:49:24,618 basehttp 6836 3528 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 19:49:28,603 services 6836 3528 Gemini client initialized successfully
+INFO 2025-09-13 19:49:29,565 basehttp 6836 3528 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 19:49:31,402 basehttp 6836 3528 "GET /upload/ HTTP/1.1" 200 23629
+INFO 2025-09-13 19:49:43,248 basehttp 6836 3528 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 19:49:43,325 basehttp 6836 3528 "GET /meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/ HTTP/1.1" 200 20622
+INFO 2025-09-13 19:49:44,086 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:49:46,274 basehttp 6836 3528 "POST /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/start/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:49:46,290 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:49:48,060 services 6836 15076 Gemini client initialized successfully
+INFO 2025-09-13 19:49:49,075 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:49:49,291 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:49:52,301 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:49:54,072 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:49:55,290 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:49:59,070 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:49:59,178 _client 6836 15076 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:50:00,066 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:01,598 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:05,060 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:05,065 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:07,286 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:09,082 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:10,312 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:14,216 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:14,277 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:17,071 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:19,631 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:19,657 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:22,651 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:24,389 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:25,293 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:27,227 _client 6836 15076 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH89RvrQ-Hrb7Jp2ugXFHMZB570icgHmLoFOMBcOL1V0ebJZ687Q-Juzb2EgVDLMeNjQMaguZTTxNwG7zNHwYkYxncEN5E56bsx_sDFfQIQ&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:50:27,259 models 6836 15076 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 19:50:29,072 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:29,077 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:50:30,698 _client 6836 15076 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:50:30,701 models 6836 15076 AFC remote call 1 is done.
+INFO 2025-09-13 19:50:31,292 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:50:32,850 _client 6836 15076 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+WARNING 2025-09-13 19:50:32,887 services 6836 15076 Chunk translation failed: 'NoneType' object has no attribute 'send', using original text
+INFO 2025-09-13 19:50:32,985 views 6836 15076 Meeting cc8f53e1-d339-4e58-9a51-fb57468b5e37 processed successfully
+INFO 2025-09-13 19:50:34,077 basehttp 6836 3528 "GET /api/meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 19:50:34,143 basehttp 6836 3528 "GET /meeting/cc8f53e1-d339-4e58-9a51-fb57468b5e37/ HTTP/1.1" 200 32411
+INFO 2025-09-13 19:51:21,551 autoreload 6836 12724 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:51:23,991 autoreload 18280 10236 Watching for file changes with StatReloader
+INFO 2025-09-13 19:53:20,703 basehttp 18280 14220 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 19:53:23,777 services 18280 14220 Gemini client initialized successfully
+INFO 2025-09-13 19:53:24,625 basehttp 18280 14220 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 19:53:26,072 basehttp 18280 14220 "GET /upload/ HTTP/1.1" 200 23624
+INFO 2025-09-13 19:53:38,054 basehttp 18280 14220 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 19:53:38,137 basehttp 18280 14220 "GET /meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/ HTTP/1.1" 200 20622
+INFO 2025-09-13 19:53:38,830 basehttp 18280 14220 "GET /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:53:43,822 basehttp 18280 14220 "GET /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:53:44,370 basehttp 18280 14220 "POST /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/start/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:53:44,388 basehttp 18280 14220 "GET /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:53:45,877 services 18280 14576 Gemini client initialized successfully
+INFO 2025-09-13 19:53:47,399 basehttp 18280 14220 "GET /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:53:49,050 basehttp 18280 14220 "GET /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:53:49,450 _client 18280 14576 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:53:51,061 basehttp 18280 14220 "GET /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:53:53,281 _client 18280 14576 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH8922ivItSb58rxHY5fFCVYZzsZ-hR8iHNUfuWnHOmvQqwHCCFdabNmI595hicBWGUcVwuuvif8nk-4wSRisSIAwiWEaFlmGTbnIC5ncXQ&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:53:53,304 models 18280 14576 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 19:53:54,066 basehttp 18280 14220 "GET /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:53:54,072 basehttp 18280 14220 "GET /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:53:54,982 _client 18280 14576 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:53:54,988 models 18280 14576 AFC remote call 1 is done.
+INFO 2025-09-13 19:53:56,007 _client 18280 14576 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+INFO 2025-09-13 19:53:56,661 basehttp 18280 14220 "GET /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/status/ HTTP/1.1" 200 118
+WARNING 2025-09-13 19:53:57,228 services 18280 14576 Translation attempt 1 returned invalid result
+WARNING 2025-09-13 19:53:58,877 services 18280 14576 Translation attempt 2 returned invalid result
+INFO 2025-09-13 19:53:59,062 basehttp 18280 14220 "GET /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:54:00,070 basehttp 18280 14220 "GET /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/status/ HTTP/1.1" 200 118
+WARNING 2025-09-13 19:54:00,214 services 18280 14576 Translation attempt 3 returned invalid result
+WARNING 2025-09-13 19:54:00,214 services 18280 14576 All translation attempts failed for chunk, using original text
+INFO 2025-09-13 19:54:00,300 views 18280 14576 Meeting 8103809e-f22b-42ba-a07c-1465e3ee3540 processed successfully
+INFO 2025-09-13 19:54:02,786 basehttp 18280 14220 "GET /api/meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 19:54:03,009 basehttp 18280 14220 "GET /meeting/8103809e-f22b-42ba-a07c-1465e3ee3540/ HTTP/1.1" 200 32411
+INFO 2025-09-13 19:54:32,180 autoreload 18280 10236 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:54:34,021 autoreload 4988 7904 Watching for file changes with StatReloader
+INFO 2025-09-13 19:54:43,586 autoreload 4988 7904 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:54:45,198 autoreload 7076 9716 Watching for file changes with StatReloader
+INFO 2025-09-13 19:56:21,373 autoreload 12340 14448 Watching for file changes with StatReloader
+INFO 2025-09-13 19:56:26,346 basehttp 12340 4812 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 19:56:30,594 services 12340 4812 Gemini client initialized successfully
+INFO 2025-09-13 19:56:31,703 basehttp 12340 4812 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 19:56:32,661 basehttp 12340 4812 "GET /upload/ HTTP/1.1" 200 23626
+INFO 2025-09-13 19:56:47,819 basehttp 12340 4812 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 19:56:47,899 basehttp 12340 4812 "GET /meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/ HTTP/1.1" 200 20622
+INFO 2025-09-13 19:56:48,606 basehttp 12340 4812 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:56:52,300 basehttp 12340 4812 "POST /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/start/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:56:52,315 basehttp 12340 4812 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:56:53,585 basehttp 12340 4812 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:56:54,717 services 12340 16840 Gemini client initialized successfully
+INFO 2025-09-13 19:56:55,315 basehttp 12340 16052 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 19:56:58,316 basehttp 12340 16052 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:56:58,602 basehttp 12340 16052 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:57:01,311 basehttp 12340 16052 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:57:03,582 basehttp 12340 16052 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:57:04,060 _client 12340 16840 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:57:05,057 basehttp 12340 5252 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:57:07,513 _client 12340 16840 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH8_-TYaUDScQ_wWBq23K4d09dhorUTY8cnupEuA0mxXkXZfphXu7AeA0kiG5iLZIZU6TwXRDGP8w6ak70CPtKuWSiQRtIMcUuSyhqthbwg&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:57:07,535 models 12340 16840 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 19:57:08,071 basehttp 12340 5252 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:57:09,063 basehttp 12340 5252 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 19:57:10,241 _client 12340 16840 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 19:57:10,243 models 12340 16840 AFC remote call 1 is done.
+INFO 2025-09-13 19:57:11,065 basehttp 12340 5252 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 19:57:11,927 _client 12340 16840 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+INFO 2025-09-13 19:57:13,198 _client 12340 16840 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=hi&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+INFO 2025-09-13 19:57:13,283 views 12340 16840 Meeting 17d31de7-0a51-4004-80b7-eb9bf4c657f6 processed successfully
+INFO 2025-09-13 19:57:13,716 basehttp 12340 5252 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 19:57:13,892 basehttp 12340 5252 "GET /api/meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 19:57:14,091 basehttp 12340 5252 "GET /meeting/17d31de7-0a51-4004-80b7-eb9bf4c657f6/ HTTP/1.1" 200 32131
+INFO 2025-09-13 19:57:14,092 basehttp 12340 18504 - Broken pipe from ('127.0.0.1', 31143)
+INFO 2025-09-13 19:59:00,956 autoreload 12340 14448 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:59:03,046 autoreload 13352 14416 Watching for file changes with StatReloader
+INFO 2025-09-13 19:59:08,898 autoreload 13352 14416 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:59:10,641 autoreload 11860 2320 Watching for file changes with StatReloader
+INFO 2025-09-13 19:59:26,027 autoreload 11860 2320 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 19:59:27,559 autoreload 3556 2840 Watching for file changes with StatReloader
+INFO 2025-09-13 20:00:11,702 autoreload 3556 2840 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 20:00:13,405 autoreload 13576 3176 Watching for file changes with StatReloader
+INFO 2025-09-13 20:00:44,157 autoreload 13576 3176 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 20:00:45,523 autoreload 4228 8448 Watching for file changes with StatReloader
+INFO 2025-09-13 20:00:50,437 autoreload 4228 8448 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 20:00:52,162 autoreload 19048 1612 Watching for file changes with StatReloader
+INFO 2025-09-13 20:01:50,365 basehttp 19048 6388 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 20:01:53,975 services 19048 6388 Gemini client initialized successfully
+INFO 2025-09-13 20:01:54,796 basehttp 19048 6388 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 20:02:08,440 basehttp 19048 6388 "GET /upload/ HTTP/1.1" 200 23629
+INFO 2025-09-13 20:02:23,946 basehttp 19048 6388 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 20:02:24,082 basehttp 19048 6388 "GET /meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/ HTTP/1.1" 200 20622
+INFO 2025-09-13 20:02:24,735 basehttp 19048 6388 "GET /api/meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 20:02:27,746 basehttp 19048 6388 "POST /api/meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/start/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:02:27,769 basehttp 19048 6388 "GET /api/meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 20:02:29,081 services 19048 10836 Gemini client initialized successfully
+INFO 2025-09-13 20:02:29,734 basehttp 19048 6388 "GET /api/meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 20:02:31,761 basehttp 19048 6388 "GET /api/meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:02:32,786 _client 19048 10836 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 20:02:34,742 basehttp 19048 6388 "GET /api/meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:02:34,973 _client 19048 10836 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH88pIZvhvqTi9XwtQUXbmwOjy-sknuvVn0tDNTNzE5wdNRLqJUXe1s2zbPhAlhu8OG2Usma9X6Scqu-5cb0oPwpwtj_vkm1LB4Txv70Hww&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 20:02:35,021 models 19048 10836 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 20:02:35,760 basehttp 19048 6388 "GET /api/meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:02:39,738 basehttp 19048 6388 "GET /api/meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:02:39,761 basehttp 19048 6388 "GET /api/meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:02:43,802 _client 19048 10836 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 20:02:43,804 models 19048 10836 AFC remote call 1 is done.
+INFO 2025-09-13 20:02:44,064 basehttp 19048 6388 "GET /api/meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 20:02:45,063 basehttp 19048 6388 "GET /api/meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/status/ HTTP/1.1" 200 118
+INFO 2025-09-13 20:02:45,069 _client 19048 10836 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+INFO 2025-09-13 20:02:45,350 _client 19048 10836 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=hi&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+INFO 2025-09-13 20:02:45,425 views 19048 10836 Meeting 25934287-ea51-4952-9ce3-ea8dc7f5e639 processed successfully
+INFO 2025-09-13 20:02:47,757 basehttp 19048 6388 "GET /api/meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 20:02:47,800 basehttp 19048 6388 "GET /meeting/25934287-ea51-4952-9ce3-ea8dc7f5e639/ HTTP/1.1" 200 32131
+INFO 2025-09-13 20:07:46,813 autoreload 19048 1612 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 20:07:49,162 autoreload 3368 6432 Watching for file changes with StatReloader
+INFO 2025-09-13 20:08:06,843 autoreload 3368 6432 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 20:08:09,336 autoreload 18184 18264 Watching for file changes with StatReloader
+INFO 2025-09-13 20:09:02,572 autoreload 18184 18264 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 20:09:04,637 autoreload 13608 6044 Watching for file changes with StatReloader
+INFO 2025-09-13 20:09:37,382 basehttp 13608 15096 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 20:09:41,856 services 13608 15096 Gemini client initialized successfully
+INFO 2025-09-13 20:09:42,635 basehttp 13608 15096 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 20:09:46,451 basehttp 13608 15096 "GET /upload/ HTTP/1.1" 200 23631
+INFO 2025-09-13 20:10:05,006 basehttp 13608 15096 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 20:10:05,061 basehttp 13608 15096 "GET /meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/ HTTP/1.1" 200 20622
+INFO 2025-09-13 20:10:05,843 basehttp 13608 15096 "GET /api/meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 20:10:08,402 basehttp 13608 15096 "POST /api/meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/start/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:10:08,422 basehttp 13608 15096 "GET /api/meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 20:10:10,174 services 13608 16768 Gemini client initialized successfully
+INFO 2025-09-13 20:10:10,820 basehttp 13608 15096 "GET /api/meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 20:10:12,418 basehttp 13608 15096 "GET /api/meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 20:10:13,024 services 13608 16768 Gemini client initialized successfully for text optimization
+INFO 2025-09-13 20:10:14,450 _client 13608 16768 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 20:10:15,818 basehttp 13608 15096 "GET /api/meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:10:16,417 basehttp 13608 15096 "GET /api/meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:10:16,474 _client 13608 16768 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH89SPloyI3etNanLoLqEg3nW_4q-OZisKFGELZnBl85j1D2wDHcDsT4HM32y1DD_s168kzPVTEBJQnwUnlU_gVHK1Bfv8Rm9vosImKx8HA&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 20:10:16,511 models 13608 16768 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 20:10:18,945 _client 13608 16768 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 20:10:18,948 models 13608 16768 AFC remote call 1 is done.
+INFO 2025-09-13 20:10:19,936 _client 13608 16768 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+INFO 2025-09-13 20:10:20,270 _client 13608 16768 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=hi&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+INFO 2025-09-13 20:10:20,320 models 13608 16768 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 20:10:20,416 basehttp 13608 15096 "GET /api/meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 20:10:20,816 basehttp 13608 15096 "GET /api/meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 20:10:24,414 basehttp 13608 15096 "GET /api/meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 20:10:24,930 _client 13608 16768 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 20:10:24,933 models 13608 16768 AFC remote call 1 is done.
+INFO 2025-09-13 20:10:25,010 views 13608 16768 Meeting b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d processed successfully
+INFO 2025-09-13 20:10:25,815 basehttp 13608 15096 "GET /api/meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 20:10:25,867 basehttp 13608 15096 "GET /meeting/b5fe1e9b-eb43-45c0-b47e-bc0d28d0903d/ HTTP/1.1" 200 33217
+INFO 2025-09-13 20:32:46,714 autoreload 13608 6044 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 20:32:48,600 autoreload 16096 11796 Watching for file changes with StatReloader
+INFO 2025-09-13 20:33:29,272 autoreload 16096 11796 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 20:33:30,659 autoreload 16192 5876 Watching for file changes with StatReloader
+INFO 2025-09-13 20:33:38,947 autoreload 16192 5876 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 20:33:40,800 autoreload 14472 12716 Watching for file changes with StatReloader
+INFO 2025-09-13 20:33:58,685 autoreload 14472 12716 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 20:34:00,729 autoreload 6588 16084 Watching for file changes with StatReloader
+INFO 2025-09-13 20:34:58,345 autoreload 6588 16084 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\templatetags\math_filters.py changed, reloading.
+INFO 2025-09-13 20:34:59,630 autoreload 7148 19208 Watching for file changes with StatReloader
+INFO 2025-09-13 20:38:12,236 autoreload 5316 17360 Watching for file changes with StatReloader
+INFO 2025-09-13 20:38:15,968 basehttp 5316 17076 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 20:38:20,038 services 5316 17076 Gemini client initialized successfully
+INFO 2025-09-13 20:38:20,969 basehttp 5316 17076 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 20:38:23,613 basehttp 5316 17076 "GET /upload/ HTTP/1.1" 200 23632
+INFO 2025-09-13 20:38:35,744 basehttp 5316 17076 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 20:38:35,875 basehttp 5316 17076 "GET /meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/ HTTP/1.1" 200 20625
+INFO 2025-09-13 20:38:36,661 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 20:38:39,742 basehttp 5316 17076 "POST /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/start/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:38:39,755 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 20:38:41,661 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 20:38:41,965 services 5316 3592 Gemini client initialized successfully
+INFO 2025-09-13 20:38:43,760 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 20:38:44,873 services 5316 3592 Gemini client initialized successfully for text optimization
+INFO 2025-09-13 20:38:46,443 services 5316 3592 Meeting notes Gemini client initialized successfully
+INFO 2025-09-13 20:38:46,661 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:38:47,759 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:38:47,808 _client 5316 3592 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 20:38:50,300 _client 5316 3592 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH8-jmhO6hp5UC1AIYVnMfvbkKRTGgm3G1iLJC1b6i9L_YMeSp7JnJSK2K-1HO0J2L0zDlc02dLQDrRGpf9UeM2oA5AzcIepoBClEL1fmhjM&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 20:38:50,330 models 5316 3592 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 20:38:52,040 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:38:52,048 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 20:38:52,185 _client 5316 3592 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 20:38:52,189 models 5316 3592 AFC remote call 1 is done.
+INFO 2025-09-13 20:38:52,893 _client 5316 3592 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+INFO 2025-09-13 20:38:53,144 _client 5316 3592 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=hi&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+INFO 2025-09-13 20:38:53,193 models 5316 3592 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 20:38:55,758 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 20:38:56,656 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 20:38:57,708 _client 5316 3592 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 20:38:57,710 models 5316 3592 AFC remote call 1 is done.
+INFO 2025-09-13 20:38:57,768 models 5316 3592 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 20:38:59,757 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 20:39:01,655 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 20:39:03,751 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 20:39:06,199 _client 5316 3592 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 20:39:06,201 models 5316 3592 AFC remote call 1 is done.
+INFO 2025-09-13 20:39:06,236 views 5316 3592 Meeting 69ec557d-3a18-4d43-a1ca-be322cd47437 processed successfully
+INFO 2025-09-13 20:39:06,672 basehttp 5316 17076 "GET /api/meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 20:39:06,767 basehttp 5316 17076 "GET /meeting/69ec557d-3a18-4d43-a1ca-be322cd47437/ HTTP/1.1" 200 38263
+INFO 2025-09-13 21:00:14,396 autoreload 15080 9704 Watching for file changes with StatReloader
+INFO 2025-09-13 21:00:22,187 basehttp 15080 18840 "GET /test-gemini/ HTTP/1.1" 200 20205
+INFO 2025-09-13 21:00:25,828 services 15080 18840 Gemini client initialized successfully
+INFO 2025-09-13 21:00:26,957 basehttp 15080 18840 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 21:00:28,187 basehttp 15080 18840 "GET /upload/ HTTP/1.1" 200 23641
+INFO 2025-09-13 21:00:46,826 basehttp 15080 11132 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 21:00:47,023 basehttp 15080 11132 "GET /meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/ HTTP/1.1" 200 23747
+INFO 2025-09-13 21:00:47,841 basehttp 15080 11132 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 21:00:51,327 basehttp 15080 11132 "POST /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/start/ HTTP/1.1" 200 119
+INFO 2025-09-13 21:00:51,362 basehttp 15080 11132 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 21:00:52,825 basehttp 15080 10380 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 21:00:53,264 services 15080 18064 Gemini client initialized successfully
+INFO 2025-09-13 21:00:55,339 basehttp 15080 10380 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 114
+INFO 2025-09-13 21:00:56,077 services 15080 18064 Gemini client initialized successfully for text optimization
+INFO 2025-09-13 21:00:57,373 services 15080 18064 Meeting notes Gemini client initialized successfully
+INFO 2025-09-13 21:00:57,807 basehttp 15080 10380 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 21:00:59,089 _client 15080 18064 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:00:59,339 basehttp 15080 10380 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 21:01:01,482 _client 15080 18064 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH88VxLr3HlHWhXoBdPfMQm1cbbje1Iym-JwQnBV5dYxbp1apmWPqlIcz1M9M6QX7-u1lfUw1DC_cSld1Sb_dMi7cfR4XkE1XTHQ-vSwWHA&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:01:01,520 models 15080 18064 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 21:01:03,085 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 21:01:04,056 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 21:01:08,064 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 21:01:08,069 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 119
+INFO 2025-09-13 21:01:09,041 _client 15080 18064 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:01:09,054 models 15080 18064 AFC remote call 1 is done.
+INFO 2025-09-13 21:01:10,001 _client 15080 18064 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=Hello+everyone%2C+my+name+is+Tom+and+today+I+have+with+me+two+of+my+awesome+colleagues+and+we+can+start+by+getting+them+introduced.+Sameer.+Hey+everyone%2C+this+is+Sameer+and+I+help+in+articulating+the+value+provided+by+our+open+platform+and+the+plethora+of+use+cases+that+can+be+supported.+Let%27s+go+to+the+next+one.+Hi+everyone.+My+name+is+Will+and+I+talk+about+the+how%2C+how+do+we+use+the+APIs%3F+How+do+we+integrate+them%3F+How+do+we+deploy+them+go+live+in+our+production+applications%3F+Awesome.+Thanks+guys "HTTP/2 200 OK"
+INFO 2025-09-13 21:01:10,051 models 15080 18064 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 21:01:11,631 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:12,805 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:15,343 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:17,810 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:20,063 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:23,059 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:24,070 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:28,060 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:28,065 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:32,111 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:32,354 _client 15080 18064 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:01:32,373 models 15080 18064 AFC remote call 1 is done.
+INFO 2025-09-13 21:01:32,456 models 15080 18064 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 21:01:32,808 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:35,338 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:38,071 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:40,066 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:43,059 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:44,071 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:48,060 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:48,065 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:51,345 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:52,810 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:56,057 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:01:58,064 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:00,060 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:02,810 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:03,343 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:07,356 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:07,810 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:11,338 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:12,805 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:15,337 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:18,070 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:20,061 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:22,822 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:23,339 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:28,070 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:28,075 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:32,063 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:33,056 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:36,060 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 117
+INFO 2025-09-13 21:02:37,633 _client 15080 18064 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:02:37,639 models 15080 18064 AFC remote call 1 is done.
+INFO 2025-09-13 21:02:37,673 views 15080 18064 Meeting 7d74f4b9-dcca-4acf-992e-3df911de185f processed successfully
+INFO 2025-09-13 21:02:38,069 basehttp 15080 17036 "GET /api/meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/status/ HTTP/1.1" 200 116
+INFO 2025-09-13 21:02:38,129 basehttp 15080 17036 "GET /meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/ HTTP/1.1" 200 56023
+INFO 2025-09-13 21:03:06,476 views 15080 17036 PDF downloaded for meeting 7d74f4b9-dcca-4acf-992e-3df911de185f
+INFO 2025-09-13 21:03:06,478 basehttp 15080 17036 "GET /meeting/7d74f4b9-dcca-4acf-992e-3df911de185f/download/pdf/ HTTP/1.1" 200 7078
+INFO 2025-09-13 21:27:36,068 autoreload 15080 9704 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+ERROR 2025-09-13 21:27:36,168 base_events 15080 9704 Cancelling an overlapped future failed
+future: <_OverlappedFuture pending cb=[_ProactorReadPipeTransport._loop_reading()]>
+Traceback (most recent call last):
+  File "D:\soft_install\py3120\Lib\asyncio\windows_events.py", line 72, in _cancel_overlapped
+    self._ov.cancel()
+OSError: [WinError 6] The handle is invalid
+INFO 2025-09-13 21:27:38,468 autoreload 17572 18264 Watching for file changes with StatReloader
+INFO 2025-09-13 21:27:47,681 autoreload 17572 18264 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 21:27:49,406 autoreload 14452 19372 Watching for file changes with StatReloader
+INFO 2025-09-13 21:28:11,637 autoreload 14452 19372 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\views.py changed, reloading.
+INFO 2025-09-13 21:28:13,633 autoreload 5416 10168 Watching for file changes with StatReloader
+INFO 2025-09-13 21:33:51,168 autoreload 5416 10168 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\views.py changed, reloading.
+INFO 2025-09-13 21:33:53,155 autoreload 2320 19408 Watching for file changes with StatReloader
+INFO 2025-09-13 21:35:49,340 basehttp 2320 5064 "GET /test-gemini/ HTTP/1.1" 200 22663
+INFO 2025-09-13 21:35:58,123 services 2320 11276 Gemini client initialized successfully
+INFO 2025-09-13 21:35:59,331 basehttp 2320 11276 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 21:36:00,673 basehttp 2320 15152 "GET /test-gemini/ HTTP/1.1" 200 22663
+INFO 2025-09-13 21:36:04,347 services 2320 15152 Gemini client initialized successfully
+INFO 2025-09-13 21:36:05,573 basehttp 2320 15152 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 21:36:08,603 basehttp 2320 15152 "GET /upload/ HTTP/1.1" 200 28482
+INFO 2025-09-13 21:36:38,437 basehttp 2320 18976 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 21:36:38,798 basehttp 2320 18976 "GET /meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/ HTTP/1.1" 200 31587
+INFO 2025-09-13 21:36:40,033 basehttp 2320 18976 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 351
+INFO 2025-09-13 21:36:42,155 services 2320 15176 Gemini client initialized successfully
+INFO 2025-09-13 21:36:43,155 basehttp 2320 18976 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 351
+INFO 2025-09-13 21:36:45,997 basehttp 2320 18976 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 351
+INFO 2025-09-13 21:36:46,989 services 2320 15176 Gemini client initialized successfully for text optimization
+INFO 2025-09-13 21:36:48,936 services 2320 15176 Meeting notes Gemini client initialized successfully
+INFO 2025-09-13 21:36:49,128 basehttp 2320 18320 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 471
+INFO 2025-09-13 21:36:52,436 basehttp 2320 18320 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 472
+INFO 2025-09-13 21:36:54,998 basehttp 2320 18320 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 472
+INFO 2025-09-13 21:36:56,392 _client 2320 15176 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:36:58,000 basehttp 2320 9588 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 472
+INFO 2025-09-13 21:36:59,939 _client 2320 15176 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH89_5yIr_oEK7FtqbxtbXS6K7YVDCtQ4UOVtp513mxjMfsEuIuEdG-BiEghD2ocAGeGEwnn-RSU6nNnled7mnYuXJi051B5YTGLuP1yHsHo&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:36:59,981 models 2320 15176 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 21:37:00,999 basehttp 2320 9588 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 465
+INFO 2025-09-13 21:37:03,995 basehttp 2320 9588 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 465
+INFO 2025-09-13 21:37:06,307 _client 2320 15176 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:37:06,336 models 2320 15176 AFC remote call 1 is done.
+INFO 2025-09-13 21:37:07,175 _client 2320 15176 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=Hello+everyone%2C+my+name+is+Tom.+And+today%2C+I+have+with+me+two+of+my+awesome+colleagues%2C+and+we+can+start+by+getting+them+introduced.+Samir.+Hey+everyone.+This+is+Samir+and+I+helped+in+articulating+the+value+provided+by+our+open+platform+and+the+plethora+of+use+cases+that+can+be+supported.+Let%27s+go+to+the+next+one.+Hi+everyone.+My+name+is+Will%2C+and+I+talk+about+the+how+how+do+we+use+the+APIs%3F+How+do+we+integrate+them%3F+How+do+we+deploy+them+go+live+in+our+production+applications%3F+Awesome.+Thanks%2C+ "HTTP/2 200 OK"
+INFO 2025-09-13 21:37:07,378 models 2320 15176 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 21:37:07,763 basehttp 2320 16744 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 474
+INFO 2025-09-13 21:37:09,991 basehttp 2320 16744 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 474
+INFO 2025-09-13 21:37:12,990 basehttp 2320 16744 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 474
+INFO 2025-09-13 21:37:14,740 _client 2320 15176 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+WARNING 2025-09-13 21:37:15,486 services 2320 15176 Gemini optimization failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, using basic optimization
+INFO 2025-09-13 21:37:15,600 models 2320 15176 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 21:37:15,991 basehttp 2320 16744 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 475
+INFO 2025-09-13 21:37:19,006 basehttp 2320 4912 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 475
+INFO 2025-09-13 21:37:22,369 basehttp 2320 4912 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 475
+INFO 2025-09-13 21:37:25,000 basehttp 2320 4912 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 475
+INFO 2025-09-13 21:37:28,003 basehttp 2320 17816 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 475
+INFO 2025-09-13 21:37:30,400 _client 2320 15176 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:37:30,405 models 2320 15176 AFC remote call 1 is done.
+ERROR 2025-09-13 21:37:30,464 services 2320 15176 Meeting processing failed: sequence item 0: expected str instance, dict found
+INFO 2025-09-13 21:37:30,997 basehttp 2320 17816 "GET /api/meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/status/ HTTP/1.1" 200 544
+INFO 2025-09-13 21:37:31,198 basehttp 2320 17816 "GET /meeting/3d875ba0-3b19-4288-a9b8-5df4559125ae/ HTTP/1.1" 200 43612
+INFO 2025-09-13 21:39:04,604 autoreload 2320 19408 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+ERROR 2025-09-13 21:39:04,776 base_events 2320 19408 Cancelling an overlapped future failed
+future: <_OverlappedFuture pending cb=[_ProactorReadPipeTransport._loop_reading()]>
+Traceback (most recent call last):
+  File "D:\soft_install\py3120\Lib\asyncio\windows_events.py", line 72, in _cancel_overlapped
+    self._ov.cancel()
+OSError: [WinError 6] The handle is invalid
+INFO 2025-09-13 21:39:07,147 autoreload 13248 11860 Watching for file changes with StatReloader
+INFO 2025-09-13 21:39:24,892 autoreload 13248 11860 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 21:39:27,398 autoreload 18968 8156 Watching for file changes with StatReloader
+INFO 2025-09-13 21:39:36,799 autoreload 18968 8156 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 21:39:40,991 autoreload 18172 17824 Watching for file changes with StatReloader
+INFO 2025-09-13 21:41:36,204 autoreload 18172 17824 D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py changed, reloading.
+INFO 2025-09-13 21:41:39,178 autoreload 16276 1492 Watching for file changes with StatReloader
+INFO 2025-09-13 21:42:57,183 basehttp 16276 1532 "GET /test-gemini/ HTTP/1.1" 200 22663
+INFO 2025-09-13 21:43:01,895 services 16276 1532 Gemini client initialized successfully
+INFO 2025-09-13 21:43:03,145 basehttp 16276 1532 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-13 21:43:04,301 basehttp 16276 1532 "GET /upload/ HTTP/1.1" 200 28475
+INFO 2025-09-13 21:43:14,705 basehttp 16276 13796 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-13 21:43:14,836 basehttp 16276 13796 "GET /meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/ HTTP/1.1" 200 31587
+INFO 2025-09-13 21:43:15,929 basehttp 16276 13796 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 351
+INFO 2025-09-13 21:43:17,888 services 16276 14188 Gemini client initialized successfully
+INFO 2025-09-13 21:43:18,876 basehttp 16276 13796 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 351
+INFO 2025-09-13 21:43:21,886 basehttp 16276 13796 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 351
+INFO 2025-09-13 21:43:22,590 services 16276 14188 Gemini client initialized successfully for text optimization
+INFO 2025-09-13 21:43:24,884 basehttp 16276 13796 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 351
+INFO 2025-09-13 21:43:24,940 services 16276 14188 Meeting notes Gemini client initialized successfully
+INFO 2025-09-13 21:43:27,064 _client 16276 14188 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:43:27,883 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 472
+INFO 2025-09-13 21:43:29,678 _client 16276 14188 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH885xHlK6SiN3YJSMJrUk01Xu-PCV_3wwvfj-oE1wDcGMoaxHcoezu59MR_5PHwloj7AlFvi6IdY5m8DtUlUF6MmV1ZTY9QH18Sw0tgHpw&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:43:29,719 models 16276 14188 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 21:43:30,918 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 465
+INFO 2025-09-13 21:43:33,871 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 465
+INFO 2025-09-13 21:43:36,869 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 465
+INFO 2025-09-13 21:43:39,865 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 465
+INFO 2025-09-13 21:43:42,880 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:43:45,878 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:43:48,873 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:43:52,202 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:43:54,873 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:43:57,872 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:44:00,867 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:44:03,872 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:44:07,455 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:44:10,077 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:44:12,878 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:44:16,061 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:44:19,062 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:44:21,874 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:44:24,868 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:44:27,874 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:44:30,870 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 466
+INFO 2025-09-13 21:44:32,925 _client 16276 14188 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:44:32,933 models 16276 14188 AFC remote call 1 is done.
+INFO 2025-09-13 21:44:33,877 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 445
+INFO 2025-09-13 21:44:35,138 _client 16276 14188 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=Hello+everyone%2C+my+name+is+Tom%2C+and+today+I+have+with+me+two+of+my+awesome+colleagues%2C+and+we+can+start+by+getting+them+introduced.+Samir.+Hey+everyone.+This+is+Samir+and+I+helped+in+articulating+the+value+provided+by+our+open+platform+and+the+plethora+of+use+cases+that+can+be+supported.+Let%27s+go+to+the+next+one.+Hi+everyone.+My+name+is+Will+and+I+talk+about+the+how%2C+how+do+we+use+the+APIs%3F+How+do+we+integrate+them%3F+How+do+we+deploy+them+go+live+in+our+production+applications%3F+Awesome.+Thanks%2C+g "HTTP/2 200 OK"
+INFO 2025-09-13 21:44:35,334 models 16276 14188 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 21:44:37,366 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 474
+INFO 2025-09-13 21:44:40,061 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 474
+INFO 2025-09-13 21:44:43,066 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 474
+INFO 2025-09-13 21:44:46,086 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 474
+INFO 2025-09-13 21:44:49,074 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 474
+INFO 2025-09-13 21:44:51,884 basehttp 16276 15016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 474
+INFO 2025-09-13 21:44:54,867 basehttp 16276 19016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 474
+INFO 2025-09-13 21:44:57,348 _client 16276 14188 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:44:57,349 models 16276 14188 AFC remote call 1 is done.
+INFO 2025-09-13 21:44:57,448 models 16276 14188 AFC is enabled with max remote calls: 10.
+INFO 2025-09-13 21:44:57,866 basehttp 16276 19016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 476
+INFO 2025-09-13 21:45:00,873 basehttp 16276 19016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 476
+INFO 2025-09-13 21:45:03,875 basehttp 16276 19016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 476
+INFO 2025-09-13 21:45:07,233 basehttp 16276 19016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 476
+INFO 2025-09-13 21:45:09,017 _client 16276 14188 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-13 21:45:09,019 models 16276 14188 AFC remote call 1 is done.
+INFO 2025-09-13 21:45:09,890 basehttp 16276 19016 "GET /api/meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/status/ HTTP/1.1" 200 427
+INFO 2025-09-13 21:45:10,018 basehttp 16276 19016 "GET /meeting/5c4f955f-76a6-4618-aaf3-107fa2232d3f/ HTTP/1.1" 200 66792
+INFO 2025-09-14 11:34:55,165 autoreload 8848 1980 Watching for file changes with StatReloader
+INFO 2025-09-14 11:35:05,830 basehttp 8848 15120 "GET / HTTP/1.1" 200 27978
+WARNING 2025-09-14 11:35:08,715 log 8848 15120 Not Found: /favicon.ico
+WARNING 2025-09-14 11:35:08,717 basehttp 8848 15120 "GET /favicon.ico HTTP/1.1" 404 6035
+INFO 2025-09-14 11:35:12,772 basehttp 8848 15120 "GET /test-gemini/ HTTP/1.1" 200 22663
+INFO 2025-09-14 11:35:15,559 services 8848 15120 Gemini client initialized successfully
+INFO 2025-09-14 11:35:16,587 basehttp 8848 15120 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-14 11:35:18,198 basehttp 8848 15120 "GET /upload/ HTTP/1.1" 200 28504
+INFO 2025-09-14 11:35:50,160 basehttp 8848 15120 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-14 11:35:50,371 basehttp 8848 15120 "GET /meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/ HTTP/1.1" 200 31590
+INFO 2025-09-14 11:35:51,292 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 333
+INFO 2025-09-14 11:35:52,994 services 8848 4044 Gemini client initialized successfully
+INFO 2025-09-14 11:35:54,284 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 333
+INFO 2025-09-14 11:35:56,227 services 8848 4044 Gemini client initialized successfully for text optimization
+INFO 2025-09-14 11:35:57,280 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 333
+INFO 2025-09-14 11:35:57,561 services 8848 4044 Meeting notes Gemini client initialized successfully
+INFO 2025-09-14 11:35:59,996 _client 8848 4044 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-14 11:36:00,280 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 444
+INFO 2025-09-14 11:36:02,444 _client 8848 4044 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH88C7q_TjZYZTYuL3fRp3j32SdE3u20-qsXcp9e69IZiyMGv-X22VYZJeoKzoEIdamXZrQUmacfQfCi07XiT6nSQxgmGWIXt_at1CvW8i-A&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-14 11:36:02,467 models 8848 4044 AFC is enabled with max remote calls: 10.
+INFO 2025-09-14 11:36:03,294 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 437
+INFO 2025-09-14 11:36:05,185 _client 8848 4044 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-14 11:36:05,191 models 8848 4044 AFC remote call 1 is done.
+INFO 2025-09-14 11:36:06,294 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 444
+INFO 2025-09-14 11:36:09,053 _client 8848 4044 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%DB%8C%DA%A9%D9%85%DB%94+%D9%85%DB%8C%D8%B1%D8%A7+%D9%86%D8%A7%D9%85+%D8%B3%DB%8C%D8%AF+%D8%B9%D9%88%D9%86+%D9%85%D8%AD%D9%85%D8%AF+%DB%81%DB%92%DB%94+%D8%A7%D9%88%D8%B1+%D9%85%DB%8C%DA%BA+%D8%A2%D9%BE+%DA%A9%DB%92+%D8%B3%D8%A7%D9%85%D9%86%DB%92+%D8%A7%D8%B3+%D9%85%DB%8C%D9%B9%D9%86%DA%AF+%D9%85%DB%8C%DA%BA+%D8%A7%DB%8C%DA%A9+%D8%B3%D8%A7%D9%81%D9%B9+%D9%88%DB%8C%D8%A6%D8%B1+%DA%A9%D8%A7+%D8%A2%D8%A6%DB%8C%DA%88%DB%8C%D8%A7+%D9%BE%DB%8C%D8%B4+%DA%A9%D8%B1%D9%86%DB%92+%D9%84%DA%AF%D8%A7+%DB%81%D9%88%DA%BA%DB%94+%D8%A7%D8%B3+%D8%B3%D8%A7%D9%81%D9%B9+%D9%88%DB%8C%D8%A6%D8%B1+%DA%A9%D8%A7+%D9%85%D9%82%D8%B5%D8%AF+%D8%A8%D9%86%DB%8C%D8%A7%D8%AF%DB%8C+%D8%B7%D9%88%D8%B1+%D9%BE%D8%B1+%D9%81%DB%8C%D8%B3+%DA%88%DB%8C%D9%B9%DB%8C%DA%A9%D8%B4%D9%86+%D8%A7%DB%92+%D8%A2%D8%A6%DB%8C+%DA%A9%DB%92+%D8%B0%D8%B1%DB%8C%D8%B9%DB%92+%D8%A7%D9%B9%DB%8C%D9%86%DA%88%D9%86%D8%B3+%D8%B3%D8%B3%D9%B9%D9%85+%D8%A8%D9%86%D8%A7%D9%86%D8%A7+%DB%81%DB%92%DB%94+%DA%A9%DB%81+%DB%81%D9%85+%D8%A7%DB%8C%DA%A9+%D8%A7%DA%86%DA%BE%D8%A7+%D9%81%DB%8C%D8%B3+%D8%A7%D9%B9%DB%8C%D9%86%DA%88%D9%86%D8%B3+%D8%B3%D8%B3%D9%B9%D9%85+%DA%A9%DB%8C%D8%B3%DB%92+%D8%A8%D9%86%D8%A7+%D8%B3%DA%A9%D8%AA%DB%92+%DB%81%DB%8C%DA%BA+%D8%AC%D9%88+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D8%B3%DB%92+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D8%B3%D9%B9%D9%88%DA%88%D9%86%D9%B9%D8%B3+%DA%A9%D9%88+%DB%8C%D8%A7+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D8%B3%DB%92+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D9%84%D9%88%DA%AF%D9%88%DA%BA+%DA%A9%D9%88+%D8%B3%D9%BE%D9%88%D8%B1%D9%B9+%DA%A9%D8%B1+%D8%B3%DA%A9%D8%AA%D8%A7+%DB%81%D9%88%DB%94+%D8%AA%D9%88+%DA%A9%DB%8C%D8%A7+%D8%A7%D8%A8+%D8%A7%D8%B3+%D8%A8%D8%A7%D8%B1%DB%92+%D9%85%DB%8C%DA%BA+%D8%A2%D9%BE+%DA%A9%D8%A7+%DA%A9%DB%8C%D8%A7+%D8%AE%DB%8C%D8%A7%D9%84+%DB%81%DB%92%D8%9F+%D8%A2%D9%BE+%DA%A9%D8%A7+%D8%A2%D8%A6%DB%8C%DA%88%DB%8C%D8%A7+%D9%BE%DB%8C%D8%B4+%DA%A9%D8%B1+%D8%AF%D9%88%DA%BA%DB%94+%D8%A8%DB%81%D8%AA+%D8%A7%DA%86%DA%BE%D8%A7+%D8%A2%D8%A6%DB%8C%DA%88%DB%8C%D8%A7+%DB%81%DB%92+%DA%A9%DB%81+%D9%81%DB%8C%D8%B3+%D8%B3%DA%A9%DB%8C%D9%86%D9%86%DA%AF+%DA%A9%DB%92+%D8%AA%DA%BE%D8%B1%D9%88+%D8%AC%D9%88+%DB%81%DB%92+%D9%88%DB%81+%D8%B3%D9%B9%D9%88%DA%88%D9%86%D9%B9%D8%B3+%DA%A9%DB%8C+%D8%A7%D9%B9%DB%8C%D9%86%DA%88%D9%86%D8%B3+%DB%81%DB%92+%D9%88%DB%81+%D9%85%D8%A7%D8%B1%DA%A9+%DA%A9%DB%8C%D8%A7+%DA%A9%D8%B1%DB%8C%DA%BA+%DA%AF%DB%92%DB%94 "HTTP/2 200 OK"
+INFO 2025-09-14 11:36:09,296 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 427
+INFO 2025-09-14 11:36:09,630 _client 8848 4044 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=ur&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%DB%8C%DA%A9%D9%85%DB%94+%D9%85%DB%8C%D8%B1%D8%A7+%D9%86%D8%A7%D9%85+%D8%B3%DB%8C%D8%AF+%D8%B9%D9%88%D9%86+%D9%85%D8%AD%D9%85%D8%AF+%DB%81%DB%92%DB%94+%D8%A7%D9%88%D8%B1+%D9%85%DB%8C%DA%BA+%D8%A2%D9%BE+%DA%A9%DB%92+%D8%B3%D8%A7%D9%85%D9%86%DB%92+%D8%A7%D8%B3+%D9%85%DB%8C%D9%B9%D9%86%DA%AF+%D9%85%DB%8C%DA%BA+%D8%A7%DB%8C%DA%A9+%D8%B3%D8%A7%D9%81%D9%B9+%D9%88%DB%8C%D8%A6%D8%B1+%DA%A9%D8%A7+%D8%A2%D8%A6%DB%8C%DA%88%DB%8C%D8%A7+%D9%BE%DB%8C%D8%B4+%DA%A9%D8%B1%D9%86%DB%92+%D9%84%DA%AF%D8%A7+%DB%81%D9%88%DA%BA%DB%94+%D8%A7%D8%B3+%D8%B3%D8%A7%D9%81%D9%B9+%D9%88%DB%8C%D8%A6%D8%B1+%DA%A9%D8%A7+%D9%85%D9%82%D8%B5%D8%AF+%D8%A8%D9%86%DB%8C%D8%A7%D8%AF%DB%8C+%D8%B7%D9%88%D8%B1+%D9%BE%D8%B1+%D9%81%DB%8C%D8%B3+%DA%88%DB%8C%D9%B9%DB%8C%DA%A9%D8%B4%D9%86+%D8%A7%DB%92+%D8%A2%D8%A6%DB%8C+%DA%A9%DB%92+%D8%B0%D8%B1%DB%8C%D8%B9%DB%92+%D8%A7%D9%B9%DB%8C%D9%86%DA%88%D9%86%D8%B3+%D8%B3%D8%B3%D9%B9%D9%85+%D8%A8%D9%86%D8%A7%D9%86%D8%A7+%DB%81%DB%92%DB%94+%DA%A9%DB%81+%DB%81%D9%85+%D8%A7%DB%8C%DA%A9+%D8%A7%DA%86%DA%BE%D8%A7+%D9%81%DB%8C%D8%B3+%D8%A7%D9%B9%DB%8C%D9%86%DA%88%D9%86%D8%B3+%D8%B3%D8%B3%D9%B9%D9%85+%DA%A9%DB%8C%D8%B3%DB%92+%D8%A8%D9%86%D8%A7+%D8%B3%DA%A9%D8%AA%DB%92+%DB%81%DB%8C%DA%BA+%D8%AC%D9%88+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D8%B3%DB%92+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D8%B3%D9%B9%D9%88%DA%88%D9%86%D9%B9%D8%B3+%DA%A9%D9%88+%DB%8C%D8%A7+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D8%B3%DB%92+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D9%84%D9%88%DA%AF%D9%88%DA%BA+%DA%A9%D9%88+%D8%B3%D9%BE%D9%88%D8%B1%D9%B9+%DA%A9%D8%B1+%D8%B3%DA%A9%D8%AA%D8%A7+%DB%81%D9%88%DB%94+%D8%AA%D9%88+%DA%A9%DB%8C%D8%A7+%D8%A7%D8%A8+%D8%A7%D8%B3+%D8%A8%D8%A7%D8%B1%DB%92+%D9%85%DB%8C%DA%BA+%D8%A2%D9%BE+%DA%A9%D8%A7+%DA%A9%DB%8C%D8%A7+%D8%AE%DB%8C%D8%A7%D9%84+%DB%81%DB%92%D8%9F+%D8%A2%D9%BE+%DA%A9%D8%A7+%D8%A2%D8%A6%DB%8C%DA%88%DB%8C%D8%A7+%D9%BE%DB%8C%D8%B4+%DA%A9%D8%B1+%D8%AF%D9%88%DA%BA%DB%94+%D8%A8%DB%81%D8%AA+%D8%A7%DA%86%DA%BE%D8%A7+%D8%A2%D8%A6%DB%8C%DA%88%DB%8C%D8%A7+%DB%81%DB%92+%DA%A9%DB%81+%D9%81%DB%8C%D8%B3+%D8%B3%DA%A9%DB%8C%D9%86%D9%86%DA%AF+%DA%A9%DB%92+%D8%AA%DA%BE%D8%B1%D9%88+%D8%AC%D9%88+%DB%81%DB%92+%D9%88%DB%81+%D8%B3%D9%B9%D9%88%DA%88%D9%86%D9%B9%D8%B3+%DA%A9%DB%8C+%D8%A7%D9%B9%DB%8C%D9%86%DA%88%D9%86%D8%B3+%DB%81%DB%92+%D9%88%DB%81+%D9%85%D8%A7%D8%B1%DA%A9+%DA%A9%DB%8C%D8%A7+%DA%A9%D8%B1%DB%8C%DA%BA+%DA%AF%DB%92%DB%94 "HTTP/2 200 OK"
+INFO 2025-09-14 11:36:09,721 models 8848 4044 AFC is enabled with max remote calls: 10.
+INFO 2025-09-14 11:36:12,291 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 472
+INFO 2025-09-14 11:36:15,285 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 473
+INFO 2025-09-14 11:36:18,284 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 473
+INFO 2025-09-14 11:36:21,290 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 473
+INFO 2025-09-14 11:36:23,163 _client 8848 4044 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-14 11:36:23,167 models 8848 4044 AFC remote call 1 is done.
+INFO 2025-09-14 11:36:23,365 models 8848 4044 AFC is enabled with max remote calls: 10.
+INFO 2025-09-14 11:36:24,286 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 475
+INFO 2025-09-14 11:36:27,283 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 475
+INFO 2025-09-14 11:36:30,282 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 475
+INFO 2025-09-14 11:36:33,280 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 475
+INFO 2025-09-14 11:36:33,425 _client 8848 4044 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-14 11:36:33,430 models 8848 4044 AFC remote call 1 is done.
+INFO 2025-09-14 11:36:36,281 basehttp 8848 15120 "GET /api/meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/status/ HTTP/1.1" 200 427
+INFO 2025-09-14 11:36:36,334 basehttp 8848 15120 "GET /meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/ HTTP/1.1" 200 57175
+INFO 2025-09-14 11:37:14,378 views 8848 15120 PDF downloaded for meeting 96bccbbe-b53e-46be-97be-ab7b5695483b
+INFO 2025-09-14 11:37:14,379 basehttp 8848 15120 "GET /meeting/96bccbbe-b53e-46be-97be-ab7b5695483b/download/pdf/ HTTP/1.1" 200 4132
+INFO 2025-09-15 16:19:06,793 autoreload 10916 8988 Watching for file changes with StatReloader
+INFO 2025-09-15 16:19:17,466 basehttp 10916 15616 "GET / HTTP/1.1" 200 27960
+WARNING 2025-09-15 16:19:20,445 log 10916 15616 Not Found: /favicon.ico
+WARNING 2025-09-15 16:19:20,447 basehttp 10916 15616 "GET /favicon.ico HTTP/1.1" 404 6035
+WARNING 2025-09-15 16:19:50,260 log 10916 15616 Not Found: /api/dashboard/stats/
+WARNING 2025-09-15 16:19:50,262 basehttp 10916 15616 "GET /api/dashboard/stats/ HTTP/1.1" 404 6062
+INFO 2025-09-15 16:20:19,948 basehttp 10916 15616 "GET /test-gemini/ HTTP/1.1" 200 22663
+INFO 2025-09-15 16:20:29,118 services 10916 15616 Gemini client initialized successfully
+INFO 2025-09-15 16:20:30,417 basehttp 10916 18228 "GET /upload/ HTTP/1.1" 200 28490
+INFO 2025-09-15 16:20:34,217 basehttp 10916 15616 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-15 16:21:41,045 basehttp 10916 16856 "GET /test-gemini/ HTTP/1.1" 200 22663
+INFO 2025-09-15 16:21:49,394 services 10916 16856 Gemini client initialized successfully
+INFO 2025-09-15 16:21:50,837 basehttp 10916 16856 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-15 16:22:04,380 basehttp 10916 16856 "GET /upload/ HTTP/1.1" 200 28490
+INFO 2025-09-15 16:22:38,658 basehttp 10916 16856 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-15 16:22:40,290 basehttp 10916 16856 "GET /meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/ HTTP/1.1" 200 31572
+INFO 2025-09-15 16:22:44,066 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:22:46,902 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:22:50,485 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:22:52,697 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:22:56,079 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:22:57,786 services 10916 18980 Gemini client initialized successfully
+INFO 2025-09-15 16:22:58,718 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:23:01,711 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:23:04,748 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:23:07,712 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:23:10,819 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:23:13,712 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:23:15,020 services 10916 18980 Gemini client initialized successfully for text optimization
+INFO 2025-09-15 16:23:16,687 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:23:19,750 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:23:20,078 services 10916 18980 Meeting notes Gemini client initialized successfully
+INFO 2025-09-15 16:23:22,706 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 452
+INFO 2025-09-15 16:23:23,021 _client 10916 18980 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:23:25,587 _client 10916 18980 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=AAwnv3Ix7nzBkSu2wgd5MmcDYcbDkpTlFG2yLI6rBkUHslZOd9n92By3N6u-lZAUocad9E5z9l-QpJ0kwyg9S-Z3-nT3o7oR8fFJ-CCY4XAFUQ&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:23:26,451 models 10916 18980 AFC is enabled with max remote calls: 10.
+INFO 2025-09-15 16:23:26,500 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 445
+INFO 2025-09-15 16:23:28,685 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 445
+INFO 2025-09-15 16:23:29,571 _client 10916 18980 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:23:29,615 models 10916 18980 AFC remote call 1 is done.
+INFO 2025-09-15 16:23:31,683 _client 10916 18980 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%DB%8C%DA%A9%D9%85+%D9%85%DB%8C%D8%B1%D8%A7+%D9%86%D8%A7%D9%85+%D8%B3%DB%8C%D8%AF+%D8%B9%D9%86+%D9%85%D8%AD%D9%85%D8%AF+%DB%81%DB%92%DB%94+%D8%A7%D9%88%D8%B1+%D9%85%DB%8C%DA%BA+%D8%A7%D9%BE+%DA%A9%DB%92+%D8%B3%D8%A7%D9%85%D9%86%DB%92+%D8%A7%D8%B3+%D9%85%DB%8C%D9%B9%D9%86%DA%AF+%D9%85%DB%8C%DA%BA+%D8%A7%DB%8C%DA%A9+%D8%B3%D8%A7%D9%81%D9%B9+%D9%88%DB%8C%D8%A6%D8%B1+%DA%A9%D8%A7+%D8%A7%D8%A6%DB%8C%DA%88%DB%8C%D8%A7+%D9%BE%DB%8C%D8%B4+%DA%A9%D8%B1%D9%86%DB%92+%D9%84%DA%AF%D8%A7+%DB%81%D9%88%DA%BA%DB%94+%D8%A7%D8%B3+%D8%B3%D8%A7%D9%81%D9%B9+%D9%88%DB%8C%D8%A6%D8%B1+%DA%A9%D8%A7+%D9%85%D9%82%D8%B5%D8%AF+%D8%A8%D9%86%DB%8C%D8%A7%D8%AF%DB%8C+%D8%B7%D9%88%D8%B1+%D9%BE%DB%81+%D9%81%DB%8C%D8%B3+%DA%88%DB%8C%D9%B9%DB%8C%DA%A9%D8%B4%D9%86+%D8%A7%DB%92+%D8%A7%D8%A6%DB%8C+%DA%A9%DB%92+%D8%B0%D8%B1%DB%8C%D8%B9%DB%92+%D8%A7%D9%B9%DB%8C%D9%86%DA%88%D9%86%D8%B3+%D8%B3%D8%B3%D9%B9%D9%85+%D8%A8%D9%86%D8%A7%D9%86%D8%A7+%DB%81%DB%92%DB%94+%DA%A9%DB%81+%DB%81%D9%85+%D8%A7%DB%8C%DA%A9+%D8%A7%DA%86%DA%BE%D8%A7+%D9%81%DB%8C%D8%B3+%D8%A7%D9%B9%DB%8C%D9%86%DA%88%D9%86%D8%B3+%D8%B3%D8%B3%D9%B9%D9%85+%DA%A9%DB%8C%D8%B3%DB%92+%D8%A8%D9%86%D8%A7+%D8%B3%DA%A9%D8%AA%DB%92+%DB%81%DB%8C%DA%BA+%D8%AC%D9%88+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D8%B3%DB%92+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D8%B3%D9%B9%D9%88%DA%88%D9%86%D9%B9%D8%B3+%DA%A9%D9%88+%DB%8C%D8%A7+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D8%B3%DB%92+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D9%84%D9%88%DA%AF%D9%88%DA%BA+%DA%A9%D9%88+%D8%B3%D9%BE%D9%88%D8%B1%D9%B9+%DA%A9%D8%B1+%D8%B3%DA%A9%D8%AA%D8%A7+%DB%81%D9%88%DB%94+%D8%B3%DB%8C%D8%AF+%D8%A7%D8%A8+%D8%A7%D8%B3+%D8%A8%D8%A7%D8%B1%DB%92+%D9%85%DB%8C%DA%BA+%D8%A7%D9%BE+%DA%A9%D8%A7+%DA%A9%DB%8C%D8%A7+%D8%AE%DB%8C%D8%A7%D9%84+%DB%81%DB%92%D8%9F+%D8%A7%D9%BE+%DA%A9%D8%A7+%D8%A7%D8%A6%DB%8C%DA%88%DB%8C%D8%A7+%D9%BE%DB%8C%D8%B4+%DA%A9%D8%B1%DB%8C%DA%BA%DB%94+%D8%A8%DB%81%D8%AA+%D8%A7%DA%86%DA%BE%D8%A7+%D8%A7%D8%A6%DB%8C%DA%88%DB%8C%D8%A7+%DB%81%DB%92+%DA%A9%DB%81+%D9%81%DB%8C%D8%B3+%D8%B3%DA%A9%DB%8C%D9%86%D9%86%DA%AF+%DA%A9%DB%92+%D8%AA%DA%BE%D8%B1%D9%88+%D8%AC%D9%88+%DB%81%DB%92+%D9%88%DB%81+%D8%A7%D8%B3%D9%B9%D9%88%DA%88%D9%86%D9%B9%D8%B3+%D8%A7%D9%BE%D9%86%DB%8C+%D8%A7%D9%B9%DB%8C%D9%86%DA%88%D9%86%D8%B3+%D8%AC%D9%88+%DB%81%DB%92+%D9%88%DB%81+%D9%85%D8%A7%D8%B1%DA%A9+%DA%A9%DB%8C%D8%A7+%DA%A9%D8%B1%DB%8C%DA%BA+%DA%AF%DB%92%DB%94 "HTTP/2 200 OK"
+INFO 2025-09-15 16:23:31,785 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 444
+INFO 2025-09-15 16:23:32,615 _client 10916 18980 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=ur&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%DB%8C%DA%A9%D9%85+%D9%85%DB%8C%D8%B1%D8%A7+%D9%86%D8%A7%D9%85+%D8%B3%DB%8C%D8%AF+%D8%B9%D9%86+%D9%85%D8%AD%D9%85%D8%AF+%DB%81%DB%92%DB%94+%D8%A7%D9%88%D8%B1+%D9%85%DB%8C%DA%BA+%D8%A7%D9%BE+%DA%A9%DB%92+%D8%B3%D8%A7%D9%85%D9%86%DB%92+%D8%A7%D8%B3+%D9%85%DB%8C%D9%B9%D9%86%DA%AF+%D9%85%DB%8C%DA%BA+%D8%A7%DB%8C%DA%A9+%D8%B3%D8%A7%D9%81%D9%B9+%D9%88%DB%8C%D8%A6%D8%B1+%DA%A9%D8%A7+%D8%A7%D8%A6%DB%8C%DA%88%DB%8C%D8%A7+%D9%BE%DB%8C%D8%B4+%DA%A9%D8%B1%D9%86%DB%92+%D9%84%DA%AF%D8%A7+%DB%81%D9%88%DA%BA%DB%94+%D8%A7%D8%B3+%D8%B3%D8%A7%D9%81%D9%B9+%D9%88%DB%8C%D8%A6%D8%B1+%DA%A9%D8%A7+%D9%85%D9%82%D8%B5%D8%AF+%D8%A8%D9%86%DB%8C%D8%A7%D8%AF%DB%8C+%D8%B7%D9%88%D8%B1+%D9%BE%DB%81+%D9%81%DB%8C%D8%B3+%DA%88%DB%8C%D9%B9%DB%8C%DA%A9%D8%B4%D9%86+%D8%A7%DB%92+%D8%A7%D8%A6%DB%8C+%DA%A9%DB%92+%D8%B0%D8%B1%DB%8C%D8%B9%DB%92+%D8%A7%D9%B9%DB%8C%D9%86%DA%88%D9%86%D8%B3+%D8%B3%D8%B3%D9%B9%D9%85+%D8%A8%D9%86%D8%A7%D9%86%D8%A7+%DB%81%DB%92%DB%94+%DA%A9%DB%81+%DB%81%D9%85+%D8%A7%DB%8C%DA%A9+%D8%A7%DA%86%DA%BE%D8%A7+%D9%81%DB%8C%D8%B3+%D8%A7%D9%B9%DB%8C%D9%86%DA%88%D9%86%D8%B3+%D8%B3%D8%B3%D9%B9%D9%85+%DA%A9%DB%8C%D8%B3%DB%92+%D8%A8%D9%86%D8%A7+%D8%B3%DA%A9%D8%AA%DB%92+%DB%81%DB%8C%DA%BA+%D8%AC%D9%88+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D8%B3%DB%92+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D8%B3%D9%B9%D9%88%DA%88%D9%86%D9%B9%D8%B3+%DA%A9%D9%88+%DB%8C%D8%A7+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D8%B3%DB%92+%D8%B2%DB%8C%D8%A7%D8%AF%DB%81+%D9%84%D9%88%DA%AF%D9%88%DA%BA+%DA%A9%D9%88+%D8%B3%D9%BE%D9%88%D8%B1%D9%B9+%DA%A9%D8%B1+%D8%B3%DA%A9%D8%AA%D8%A7+%DB%81%D9%88%DB%94+%D8%B3%DB%8C%D8%AF+%D8%A7%D8%A8+%D8%A7%D8%B3+%D8%A8%D8%A7%D8%B1%DB%92+%D9%85%DB%8C%DA%BA+%D8%A7%D9%BE+%DA%A9%D8%A7+%DA%A9%DB%8C%D8%A7+%D8%AE%DB%8C%D8%A7%D9%84+%DB%81%DB%92%D8%9F+%D8%A7%D9%BE+%DA%A9%D8%A7+%D8%A7%D8%A6%DB%8C%DA%88%DB%8C%D8%A7+%D9%BE%DB%8C%D8%B4+%DA%A9%D8%B1%DB%8C%DA%BA%DB%94+%D8%A8%DB%81%D8%AA+%D8%A7%DA%86%DA%BE%D8%A7+%D8%A7%D8%A6%DB%8C%DA%88%DB%8C%D8%A7+%DB%81%DB%92+%DA%A9%DB%81+%D9%81%DB%8C%D8%B3+%D8%B3%DA%A9%DB%8C%D9%86%D9%86%DA%AF+%DA%A9%DB%92+%D8%AA%DA%BE%D8%B1%D9%88+%D8%AC%D9%88+%DB%81%DB%92+%D9%88%DB%81+%D8%A7%D8%B3%D9%B9%D9%88%DA%88%D9%86%D9%B9%D8%B3+%D8%A7%D9%BE%D9%86%DB%8C+%D8%A7%D9%B9%DB%8C%D9%86%DA%88%D9%86%D8%B3+%D8%AC%D9%88+%DB%81%DB%92+%D9%88%DB%81+%D9%85%D8%A7%D8%B1%DA%A9+%DA%A9%DB%8C%D8%A7+%DA%A9%D8%B1%DB%8C%DA%BA+%DA%AF%DB%92%DB%94 "HTTP/2 200 OK"
+INFO 2025-09-15 16:23:32,850 models 10916 18980 AFC is enabled with max remote calls: 10.
+INFO 2025-09-15 16:23:35,196 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 473
+INFO 2025-09-15 16:23:38,085 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 473
+INFO 2025-09-15 16:23:41,224 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 473
+INFO 2025-09-15 16:23:43,711 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 473
+INFO 2025-09-15 16:23:46,691 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 473
+INFO 2025-09-15 16:23:49,688 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 473
+INFO 2025-09-15 16:23:53,575 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 473
+INFO 2025-09-15 16:23:55,755 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 473
+INFO 2025-09-15 16:23:58,387 _client 10916 18980 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:23:58,390 models 10916 18980 AFC remote call 1 is done.
+INFO 2025-09-15 16:23:58,720 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 448
+INFO 2025-09-15 16:23:58,754 models 10916 18980 AFC is enabled with max remote calls: 10.
+INFO 2025-09-15 16:24:01,720 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 476
+INFO 2025-09-15 16:24:04,839 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 476
+INFO 2025-09-15 16:24:07,718 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 476
+INFO 2025-09-15 16:24:09,190 _client 10916 18980 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:24:09,251 models 10916 18980 AFC remote call 1 is done.
+INFO 2025-09-15 16:24:10,787 basehttp 10916 16856 "GET /api/meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/status/ HTTP/1.1" 200 427
+INFO 2025-09-15 16:24:11,252 basehttp 10916 16856 "GET /meeting/0dd98b6f-11a1-492d-8878-a89e9ba9189a/ HTTP/1.1" 200 56577
+INFO 2025-09-15 16:25:14,508 basehttp 10916 16856 "GET /test-gemini/ HTTP/1.1" 200 22663
+INFO 2025-09-15 16:25:17,714 services 10916 16856 Gemini client initialized successfully
+INFO 2025-09-15 16:25:18,514 basehttp 10916 16856 "GET /api/check-api-key/ HTTP/1.1" 200 133
+INFO 2025-09-15 16:25:19,676 basehttp 10916 16856 "GET / HTTP/1.1" 200 27954
+WARNING 2025-09-15 16:25:50,399 log 10916 16856 Not Found: /api/dashboard/stats/
+WARNING 2025-09-15 16:25:50,402 basehttp 10916 16856 "GET /api/dashboard/stats/ HTTP/1.1" 404 6062
+WARNING 2025-09-15 16:26:20,382 log 10916 16856 Not Found: /api/dashboard/stats/
+WARNING 2025-09-15 16:26:20,383 basehttp 10916 16856 "GET /api/dashboard/stats/ HTTP/1.1" 404 6062
+INFO 2025-09-15 16:26:39,613 basehttp 10916 16856 "GET /test-gemini/ HTTP/1.1" 200 22663
+INFO 2025-09-15 16:26:49,090 services 10916 16856 Gemini client initialized successfully
+INFO 2025-09-15 16:26:50,614 basehttp 10916 10744 "GET /upload/ HTTP/1.1" 200 28484
+INFO 2025-09-15 16:26:54,343 basehttp 10916 16856 - Broken pipe from ('127.0.0.1', 15255)
+INFO 2025-09-15 16:27:09,505 basehttp 10916 10744 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-15 16:27:10,237 basehttp 10916 10744 "GET /meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/ HTTP/1.1" 200 31572
+INFO 2025-09-15 16:27:14,603 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:27:17,350 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:27:20,425 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:27:23,312 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:27:26,323 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:27:26,808 services 10916 5532 Gemini client initialized successfully
+INFO 2025-09-15 16:27:29,320 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:27:32,311 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:27:35,319 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:27:37,489 services 10916 5532 Gemini client initialized successfully for text optimization
+INFO 2025-09-15 16:27:38,319 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:27:41,317 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:27:44,316 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:27:44,818 services 10916 5532 Meeting notes Gemini client initialized successfully
+INFO 2025-09-15 16:27:45,986 _client 10916 5532 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:27:47,427 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 444
+INFO 2025-09-15 16:27:47,834 _client 10916 5532 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=AAwnv3J4NyZdIWityOtdoAfj0uVKBnyGkctjIcvCuzKOym69AFM-4pRvDZv1xnQhdb8_j1nU217SbfTowK13jCCFi66O6ljGhs1AOegIQIMW2Q&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:27:47,970 models 10916 5532 AFC is enabled with max remote calls: 10.
+INFO 2025-09-15 16:27:50,519 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 437
+INFO 2025-09-15 16:27:51,179 _client 10916 5532 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:27:51,230 models 10916 5532 AFC remote call 1 is done.
+ERROR 2025-09-15 16:27:51,267 services 10916 5532 Gemini transcription failed: Empty response from Gemini API
+ERROR 2025-09-15 16:27:51,459 services 10916 5532 Processing error for meeting dfd5c9ba-49a0-44b0-b004-297e6594b865: Meeting processing failed: Gemini transcription failed: Empty response from Gemini API
+ERROR 2025-09-15 16:27:51,479 services 10916 5532 Error type: AIServiceError
+ERROR 2025-09-15 16:27:51,579 services 10916 5532 Stack trace: Traceback (most recent call last):
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py", line 97, in transcribe_audio
+    raise AIServiceError("Empty response from Gemini API")
+main_app.services.AIServiceError: Empty response from Gemini API
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py", line 1075, in process_meeting
+    raw_transcript = self.speech_service.transcribe_audio(audio_path, str(meeting.id))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\aunsyedshah\techwiz\techwiz_6\tts\main_app\services.py", line 114, in transcribe_audio
+    raise AIServiceError(error_msg)
+main_app.services.AIServiceError: Gemini transcription failed: Empty response from Gemini API
+
+INFO 2025-09-15 16:27:53,450 basehttp 10916 10744 "GET /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/status/ HTTP/1.1" 200 508
+INFO 2025-09-15 16:27:53,794 basehttp 10916 10744 "GET /meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/ HTTP/1.1" 200 34255
+WARNING 2025-09-15 16:28:05,511 log 10916 10744 Bad Request: /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/start/
+WARNING 2025-09-15 16:28:05,643 basehttp 10916 10744 "POST /api/meeting/dfd5c9ba-49a0-44b0-b004-297e6594b865/start/ HTTP/1.1" 400 53
+INFO 2025-09-15 16:28:09,819 basehttp 10916 10744 "GET /test-gemini/ HTTP/1.1" 200 22663
+INFO 2025-09-15 16:28:17,749 services 10916 10744 Gemini client initialized successfully
+INFO 2025-09-15 16:28:19,156 basehttp 10916 19236 "GET /upload/ HTTP/1.1" 200 28477
+INFO 2025-09-15 16:28:23,016 basehttp 10916 10744 - Broken pipe from ('127.0.0.1', 15459)
+INFO 2025-09-15 16:28:39,290 basehttp 10916 19236 "POST /upload/ HTTP/1.1" 302 0
+INFO 2025-09-15 16:28:40,031 basehttp 10916 19236 "GET /meeting/684c34c1-6336-4493-93dc-3528612fc1f1/ HTTP/1.1" 200 31572
+INFO 2025-09-15 16:28:44,077 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:28:46,692 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:28:49,553 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:28:52,675 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:28:53,589 services 10916 18360 Gemini client initialized successfully
+INFO 2025-09-15 16:28:55,653 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:28:58,551 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:29:01,585 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:29:04,552 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:29:06,747 services 10916 18360 Gemini client initialized successfully for text optimization
+INFO 2025-09-15 16:29:07,559 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:29:10,550 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 333
+INFO 2025-09-15 16:29:12,810 services 10916 18360 Meeting notes Gemini client initialized successfully
+INFO 2025-09-15 16:29:13,556 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 451
+INFO 2025-09-15 16:29:14,142 _client 10916 18360 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:29:16,143 _client 10916 18360 HTTP Request: POST https://generativelanguage.googleapis.com/upload/v1beta/files?upload_id=ABgVH892G8Nw44khrmz7PrJTu-8nnQD2Un3ZaxomTWBsiSzTnMjIq-DdzXHJTLl0OOyqWei9ZHoXGx80yiUfpBlQroZWPu-HeAKtfbuloYI925M&upload_protocol=resumable "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:29:16,213 models 10916 18360 AFC is enabled with max remote calls: 10.
+INFO 2025-09-15 16:29:16,546 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 445
+INFO 2025-09-15 16:29:18,955 _client 10916 18360 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:29:18,980 models 10916 18360 AFC remote call 1 is done.
+INFO 2025-09-15 16:29:19,606 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 444
+INFO 2025-09-15 16:29:20,311 _client 10916 18360 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+INFO 2025-09-15 16:29:20,744 _client 10916 18360 HTTP Request: GET https://translate.googleapis.com/translate_a/single?client=gtx&sl=hi&tl=en&hl=en&dt=at&dt=bd&dt=ex&dt=ld&dt=md&dt=qca&dt=rw&dt=rm&dt=ss&dt=t&ie=UTF-8&oe=UTF-8&otf=1&ssel=0&tsel=0&tk=xxxx&q=%E0%A4%B9%E0%A4%AE+%E0%A4%8F%E0%A4%95+%E0%A4%B8%E0%A5%89%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%B5%E0%A5%87%E0%A4%AF%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%80+%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%BF%E0%A4%B6+%E0%A4%95%E0%A4%B0+%E0%A4%B0%E0%A4%B9%E0%A5%87+%E0%A4%B9%E0%A5%88%E0%A4%82+%E0%A4%9C%E0%A5%8B+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B8+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%9F%E0%A5%87%E0%A4%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A5%88%E0%A4%A8%E0%A5%87%E0%A4%9C+%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%97%E0%A4%BE%E0%A5%A4 "HTTP/2 200 OK"
+INFO 2025-09-15 16:29:20,953 models 10916 18360 AFC is enabled with max remote calls: 10.
+INFO 2025-09-15 16:29:22,579 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 471
+INFO 2025-09-15 16:29:25,786 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 471
+INFO 2025-09-15 16:29:28,536 _client 10916 18360 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:29:28,554 models 10916 18360 AFC remote call 1 is done.
+INFO 2025-09-15 16:29:28,650 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 472
+INFO 2025-09-15 16:29:28,853 models 10916 18360 AFC is enabled with max remote calls: 10.
+INFO 2025-09-15 16:29:31,553 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 475
+INFO 2025-09-15 16:29:34,582 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 475
+INFO 2025-09-15 16:29:37,583 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 475
+INFO 2025-09-15 16:29:40,580 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 475
+INFO 2025-09-15 16:29:43,550 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 475
+INFO 2025-09-15 16:29:46,549 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 475
+INFO 2025-09-15 16:29:47,086 _client 10916 18360 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+INFO 2025-09-15 16:29:47,150 models 10916 18360 AFC remote call 1 is done.
+INFO 2025-09-15 16:29:49,550 basehttp 10916 19236 "GET /api/meeting/684c34c1-6336-4493-93dc-3528612fc1f1/status/ HTTP/1.1" 200 427
+INFO 2025-09-15 16:29:49,899 basehttp 10916 19236 "GET /meeting/684c34c1-6336-4493-93dc-3528612fc1f1/ HTTP/1.1" 200 53103
+INFO 2025-09-15 16:30:11,281 views 10916 19236 PDF downloaded for meeting 684c34c1-6336-4493-93dc-3528612fc1f1
+INFO 2025-09-15 16:30:11,284 basehttp 10916 19236 "GET /meeting/684c34c1-6336-4493-93dc-3528612fc1f1/download/pdf/ HTTP/1.1" 200 2696
